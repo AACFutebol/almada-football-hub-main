@@ -14,19 +14,19 @@ const NotFound = () => {
   return (
     <div
       className="flex min-h-screen items-center justify-center bg-muted"
-      data-oid="3d_psoi"
+      data-oid="z-g0b1_"
     >
-      <div className="text-center" data-oid="z31r.ex">
-        <h1 className="mb-4 text-4xl font-bold" data-oid="_x1j_91">
+      <div className="text-center" data-oid=".ljpev1">
+        <h1 className="mb-4 text-4xl font-bold" data-oid="a5n_cun">
           404
         </h1>
-        <p className="mb-4 text-xl text-muted-foreground" data-oid="oc5u_uz">
+        <p className="mb-4 text-xl text-muted-foreground" data-oid="m7u512f">
           Oops! Page not found
         </p>
         <a
           href="/"
           className="text-primary underline hover:text-primary/90"
-          data-oid="2.rbjna"
+          data-oid=".ra_bkg"
         >
           Return to Home
         </a>

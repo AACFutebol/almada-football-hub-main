@@ -13,7 +13,7 @@ const ResizablePanelGroup = ({
       className,
     )}
     {...props}
-    data-oid="o.f4y2h"
+    data-oid="wjt-5.m"
   />
 );
 
@@ -32,14 +32,14 @@ const ResizableHandle = ({
       className,
     )}
     {...props}
-    data-oid="m0v_i7b"
+    data-oid="c1jvga:"
   >
     {withHandle && (
       <div
         className="z-10 flex h-4 w-3 items-center justify-center rounded-sm border bg-border"
-        data-oid="g0v0::h"
+        data-oid="59h.s_k"
       >
-        <GripVertical className="h-2.5 w-2.5" data-oid="6d7yu1l" />
+        <GripVertical className="h-2.5 w-2.5" data-oid="can_ba6" />
       </div>
     )}
   </ResizablePrimitive.PanelResizeHandle>

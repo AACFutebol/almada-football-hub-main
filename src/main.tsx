@@ -2,4 +2,4 @@ import { createRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
 
-createRoot(document.getElementById("root")!).render(<App data-oid="up_vlns" />);
+createRoot(document.getElementById("root")!).render(<App data-oid="nxx:kcd" />);

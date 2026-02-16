@@ -10,7 +10,7 @@ const Breadcrumb = React.forwardRef<
     separator?: React.ReactNode;
   }
 >(({ ...props }, ref) => (
-  <nav ref={ref} aria-label="breadcrumb" {...props} data-oid="_8p73nj" />
+  <nav ref={ref} aria-label="breadcrumb" {...props} data-oid="ifex540" />
 ));
 Breadcrumb.displayName = "Breadcrumb";
 
@@ -25,7 +25,7 @@ const BreadcrumbList = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="rdu.99f"
+    data-oid="eth7hqr"
   />
 ));
 BreadcrumbList.displayName = "BreadcrumbList";
@@ -38,7 +38,7 @@ const BreadcrumbItem = React.forwardRef<
     ref={ref}
     className={cn("inline-flex items-center gap-1.5", className)}
     {...props}
-    data-oid=":pn:j_a"
+    data-oid="_kfp9wr"
   />
 ));
 BreadcrumbItem.displayName = "BreadcrumbItem";
@@ -56,7 +56,7 @@ const BreadcrumbLink = React.forwardRef<
       ref={ref}
       className={cn("transition-colors hover:text-foreground", className)}
       {...props}
-      data-oid="01esyd4"
+      data-oid="y:--27g"
     />
   );
 });
@@ -73,7 +73,7 @@ const BreadcrumbPage = React.forwardRef<
     aria-current="page"
     className={cn("font-normal text-foreground", className)}
     {...props}
-    data-oid="llx102r"
+    data-oid="1basg9_"
   />
 ));
 BreadcrumbPage.displayName = "BreadcrumbPage";
@@ -88,9 +88,9 @@ const BreadcrumbSeparator = ({
     aria-hidden="true"
     className={cn("[&>svg]:size-3.5", className)}
     {...props}
-    data-oid="5_phi8h"
+    data-oid="4a_z:83"
   >
-    {children ?? <ChevronRight data-oid="z24ucgk" />}
+    {children ?? <ChevronRight data-oid="l763p3p" />}
   </li>
 );
 
@@ -105,10 +105,10 @@ const BreadcrumbEllipsis = ({
     aria-hidden="true"
     className={cn("flex h-9 w-9 items-center justify-center", className)}
     {...props}
-    data-oid="661t0sf"
+    data-oid="_v9p:49"
   >
-    <MoreHorizontal className="h-4 w-4" data-oid="t2.rp.t" />
-    <span className="sr-only" data-oid="839n72a">
+    <MoreHorizontal className="h-4 w-4" data-oid="f42qn08" />
+    <span className="sr-only" data-oid="2n2373t">
       More
     </span>
   </span>

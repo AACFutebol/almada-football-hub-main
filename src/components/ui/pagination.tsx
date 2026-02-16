@@ -10,7 +10,7 @@ const Pagination = ({ className, ...props }: React.ComponentProps<"nav">) => (
     aria-label="pagination"
     className={cn("mx-auto flex w-full justify-center", className)}
     {...props}
-    data-oid="m0pduwg"
+    data-oid="st25jsf"
   />
 );
 
@@ -24,7 +24,7 @@ const PaginationContent = React.forwardRef<
     ref={ref}
     className={cn("flex flex-row items-center gap-1", className)}
     {...props}
-    data-oid="7xzs-ix"
+    data-oid="mzdij62"
   />
 ));
 PaginationContent.displayName = "PaginationContent";
@@ -33,7 +33,7 @@ const PaginationItem = React.forwardRef<
   HTMLLIElement,
   React.ComponentProps<"li">
 >(({ className, ...props }, ref) => (
-  <li ref={ref} className={cn("", className)} {...props} data-oid="oco17sg" />
+  <li ref={ref} className={cn("", className)} {...props} data-oid="2kishh6" />
 ));
 PaginationItem.displayName = "PaginationItem";
 
@@ -58,7 +58,7 @@ const PaginationLink = ({
       className,
     )}
     {...props}
-    data-oid="82h43lt"
+    data-oid="rkno71."
   />
 );
 
@@ -73,10 +73,10 @@ const PaginationPrevious = ({
     size="default"
     className={cn("gap-1 pl-2.5", className)}
     {...props}
-    data-oid="q8s7tu9"
+    data-oid="3lqf1nr"
   >
-    <ChevronLeft className="h-4 w-4" data-oid="-f6wnv5" />
-    <span data-oid="naiw03m">Previous</span>
+    <ChevronLeft className="h-4 w-4" data-oid="0ohp8.m" />
+    <span data-oid="x1qh6e2">Previous</span>
   </PaginationLink>
 );
 
@@ -91,10 +91,10 @@ const PaginationNext = ({
     size="default"
     className={cn("gap-1 pr-2.5", className)}
     {...props}
-    data-oid="x_.oivg"
+    data-oid="krvzepi"
   >
-    <span data-oid="hv89q67">Next</span>
-    <ChevronRight className="h-4 w-4" data-oid="vpscd60" />
+    <span data-oid=".0ccdu9">Next</span>
+    <ChevronRight className="h-4 w-4" data-oid="gj5t8qn" />
   </PaginationLink>
 );
 
@@ -108,10 +108,10 @@ const PaginationEllipsis = ({
     aria-hidden
     className={cn("flex h-9 w-9 items-center justify-center", className)}
     {...props}
-    data-oid=":a8fffa"
+    data-oid="kopz-79"
   >
-    <MoreHorizontal className="h-4 w-4" data-oid="fa741h_" />
-    <span className="sr-only" data-oid="f_l0t3p">
+    <MoreHorizontal className="h-4 w-4" data-oid="80kc-gg" />
+    <span className="sr-only" data-oid="h8ycljs">
       More pages
     </span>
   </span>

@@ -21,7 +21,7 @@ const Separator = React.forwardRef<
         className,
       )}
       {...props}
-      data-oid="qtzaspl"
+      data-oid="6:4w2je"
     />
   ),
 );

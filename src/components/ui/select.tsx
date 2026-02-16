@@ -21,11 +21,11 @@ const SelectTrigger = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="8ctb09x"
+    data-oid="f8etu35"
   >
     {children}
-    <SelectPrimitive.Icon asChild data-oid="kampbw5">
-      <ChevronDown className="h-4 w-4 opacity-50" data-oid="dw:ahdu" />
+    <SelectPrimitive.Icon asChild data-oid="oucu5h:">
+      <ChevronDown className="h-4 w-4 opacity-50" data-oid="ryyvy7z" />
     </SelectPrimitive.Icon>
   </SelectPrimitive.Trigger>
 ));
@@ -42,9 +42,9 @@ const SelectScrollUpButton = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="j0a0kmn"
+    data-oid="f:0:7rk"
   >
-    <ChevronUp className="h-4 w-4" data-oid="3vzlc4." />
+    <ChevronUp className="h-4 w-4" data-oid="m1j2iuz" />
   </SelectPrimitive.ScrollUpButton>
 ));
 SelectScrollUpButton.displayName = SelectPrimitive.ScrollUpButton.displayName;
@@ -60,9 +60,9 @@ const SelectScrollDownButton = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="od0xmoj"
+    data-oid="3fgjgi8"
   >
-    <ChevronDown className="h-4 w-4" data-oid="__o7xmk" />
+    <ChevronDown className="h-4 w-4" data-oid="p_hh9m3" />
   </SelectPrimitive.ScrollDownButton>
 ));
 SelectScrollDownButton.displayName =
@@ -72,7 +72,7 @@ const SelectContent = React.forwardRef<
   React.ElementRef<typeof SelectPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof SelectPrimitive.Content>
 >(({ className, children, position = "popper", ...props }, ref) => (
-  <SelectPrimitive.Portal data-oid="hmf80ws">
+  <SelectPrimitive.Portal data-oid="xn41_n4">
     <SelectPrimitive.Content
       ref={ref}
       className={cn(
@@ -83,20 +83,20 @@ const SelectContent = React.forwardRef<
       )}
       position={position}
       {...props}
-      data-oid="355w30p"
+      data-oid="9x:w01t"
     >
-      <SelectScrollUpButton data-oid="tc6nj3d" />
+      <SelectScrollUpButton data-oid="vbhop8y" />
       <SelectPrimitive.Viewport
         className={cn(
           "p-1",
           position === "popper" &&
             "h-[var(--radix-select-trigger-height)] w-full min-w-[var(--radix-select-trigger-width)]",
         )}
-        data-oid="57._grz"
+        data-oid="6x0en2."
       >
         {children}
       </SelectPrimitive.Viewport>
-      <SelectScrollDownButton data-oid="_0b11rq" />
+      <SelectScrollDownButton data-oid="sv2p7h:" />
     </SelectPrimitive.Content>
   </SelectPrimitive.Portal>
 ));
@@ -110,7 +110,7 @@ const SelectLabel = React.forwardRef<
     ref={ref}
     className={cn("py-1.5 pl-8 pr-2 text-sm font-semibold", className)}
     {...props}
-    data-oid="_es60sg"
+    data-oid="qmj:.2o"
   />
 ));
 SelectLabel.displayName = SelectPrimitive.Label.displayName;
@@ -126,18 +126,18 @@ const SelectItem = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="duequ_:"
+    data-oid="v3:ku2b"
   >
     <span
       className="absolute left-2 flex h-3.5 w-3.5 items-center justify-center"
-      data-oid="0d97lh1"
+      data-oid="l_ipbsj"
     >
-      <SelectPrimitive.ItemIndicator data-oid="--7bzcu">
-        <Check className="h-4 w-4" data-oid="yaszd6l" />
+      <SelectPrimitive.ItemIndicator data-oid="8ji47a9">
+        <Check className="h-4 w-4" data-oid="xxqd5t8" />
       </SelectPrimitive.ItemIndicator>
     </span>
 
-    <SelectPrimitive.ItemText data-oid="zl:egea">
+    <SelectPrimitive.ItemText data-oid="eeeh:.r">
       {children}
     </SelectPrimitive.ItemText>
   </SelectPrimitive.Item>
@@ -152,7 +152,7 @@ const SelectSeparator = React.forwardRef<
     ref={ref}
     className={cn("-mx-1 my-1 h-px bg-muted", className)}
     {...props}
-    data-oid="cmrd1eu"
+    data-oid="34s6m9m"
   />
 ));
 SelectSeparator.displayName = SelectPrimitive.Separator.displayName;

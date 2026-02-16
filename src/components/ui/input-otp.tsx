@@ -16,7 +16,7 @@ const InputOTP = React.forwardRef<
     )}
     className={cn("disabled:cursor-not-allowed", className)}
     {...props}
-    data-oid="2k30zsz"
+    data-oid="r5q2p6q"
   />
 ));
 InputOTP.displayName = "InputOTP";
@@ -29,7 +29,7 @@ const InputOTPGroup = React.forwardRef<
     ref={ref}
     className={cn("flex items-center", className)}
     {...props}
-    data-oid="q0b1uqt"
+    data-oid="ubckqkp"
   />
 ));
 InputOTPGroup.displayName = "InputOTPGroup";
@@ -50,17 +50,17 @@ const InputOTPSlot = React.forwardRef<
         className,
       )}
       {...props}
-      data-oid="hd2.5-."
+      data-oid="h1heyyl"
     >
       {char}
       {hasFakeCaret && (
         <div
           className="pointer-events-none absolute inset-0 flex items-center justify-center"
-          data-oid="t_5p_t1"
+          data-oid="bfc.jte"
         >
           <div
             className="animate-caret-blink h-4 w-px bg-foreground duration-1000"
-            data-oid="c6k.uto"
+            data-oid="30.c3--"
           />
         </div>
       )}
@@ -73,8 +73,8 @@ const InputOTPSeparator = React.forwardRef<
   React.ElementRef<"div">,
   React.ComponentPropsWithoutRef<"div">
 >(({ ...props }, ref) => (
-  <div ref={ref} role="separator" {...props} data-oid="u70.p13">
-    <Dot data-oid="a3g347." />
+  <div ref={ref} role="separator" {...props} data-oid="srk1we0">
+    <Dot data-oid="xf75_to" />
   </div>
 ));
 InputOTPSeparator.displayName = "InputOTPSeparator";

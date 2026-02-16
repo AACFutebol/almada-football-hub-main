@@ -25,7 +25,7 @@ const Menubar = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="ho1xenk"
+    data-oid="nmco0cn"
   />
 ));
 Menubar.displayName = MenubarPrimitive.Root.displayName;
@@ -41,7 +41,7 @@ const MenubarTrigger = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="7tl9apf"
+    data-oid="r00u4n8"
   />
 ));
 MenubarTrigger.displayName = MenubarPrimitive.Trigger.displayName;
@@ -60,10 +60,10 @@ const MenubarSubTrigger = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="7elp4ak"
+    data-oid="4f2czut"
   >
     {children}
-    <ChevronRight className="ml-auto h-4 w-4" data-oid="lapc4j5" />
+    <ChevronRight className="ml-auto h-4 w-4" data-oid=".v-01a4" />
   </MenubarPrimitive.SubTrigger>
 ));
 MenubarSubTrigger.displayName = MenubarPrimitive.SubTrigger.displayName;
@@ -79,7 +79,7 @@ const MenubarSubContent = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="zkd25g:"
+    data-oid="9375q8h"
   />
 ));
 MenubarSubContent.displayName = MenubarPrimitive.SubContent.displayName;
@@ -92,7 +92,7 @@ const MenubarContent = React.forwardRef<
     { className, align = "start", alignOffset = -4, sideOffset = 8, ...props },
     ref,
   ) => (
-    <MenubarPrimitive.Portal data-oid="rb:4:7:">
+    <MenubarPrimitive.Portal data-oid="zkax2o9">
       <MenubarPrimitive.Content
         ref={ref}
         align={align}
@@ -103,7 +103,7 @@ const MenubarContent = React.forwardRef<
           className,
         )}
         {...props}
-        data-oid="mm7f_6x"
+        data-oid="lp63olv"
       />
     </MenubarPrimitive.Portal>
   ),
@@ -124,7 +124,7 @@ const MenubarItem = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="leoagch"
+    data-oid="lfwy6q_"
   />
 ));
 MenubarItem.displayName = MenubarPrimitive.Item.displayName;
@@ -141,14 +141,14 @@ const MenubarCheckboxItem = React.forwardRef<
     )}
     checked={checked}
     {...props}
-    data-oid="z9d09x8"
+    data-oid="54ds-mp"
   >
     <span
       className="absolute left-2 flex h-3.5 w-3.5 items-center justify-center"
-      data-oid="zi4ucar"
+      data-oid="5ir:5hp"
     >
-      <MenubarPrimitive.ItemIndicator data-oid="ikee34m">
-        <Check className="h-4 w-4" data-oid="z1mu05p" />
+      <MenubarPrimitive.ItemIndicator data-oid="je4pv2a">
+        <Check className="h-4 w-4" data-oid="btf8_x9" />
       </MenubarPrimitive.ItemIndicator>
     </span>
     {children}
@@ -167,14 +167,14 @@ const MenubarRadioItem = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="hj:q-5k"
+    data-oid="56_yipx"
   >
     <span
       className="absolute left-2 flex h-3.5 w-3.5 items-center justify-center"
-      data-oid="m8y55b3"
+      data-oid="x1c6_9a"
     >
-      <MenubarPrimitive.ItemIndicator data-oid="az4koow">
-        <Circle className="h-2 w-2 fill-current" data-oid="ft8t7y5" />
+      <MenubarPrimitive.ItemIndicator data-oid="w0nzvfu">
+        <Circle className="h-2 w-2 fill-current" data-oid="b.06aar" />
       </MenubarPrimitive.ItemIndicator>
     </span>
     {children}
@@ -196,7 +196,7 @@ const MenubarLabel = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="lpm8xfh"
+    data-oid="0f84r7a"
   />
 ));
 MenubarLabel.displayName = MenubarPrimitive.Label.displayName;
@@ -209,7 +209,7 @@ const MenubarSeparator = React.forwardRef<
     ref={ref}
     className={cn("-mx-1 my-1 h-px bg-muted", className)}
     {...props}
-    data-oid="7ol8t_s"
+    data-oid="geack4m"
   />
 ));
 MenubarSeparator.displayName = MenubarPrimitive.Separator.displayName;
@@ -225,7 +225,7 @@ const MenubarShortcut = ({
         className,
       )}
       {...props}
-      data-oid="u8f.i82"
+      data-oid="2_9f13u"
     />
   );
 };

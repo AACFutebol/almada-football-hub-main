@@ -22,7 +22,7 @@ const NavLink = forwardRef<HTMLAnchorElement, NavLinkCompatProps>(
           )
         }
         {...props}
-        data-oid="e7t5ard"
+        data-oid="uuxlrw5"
       />
     );
   },

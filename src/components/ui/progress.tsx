@@ -14,12 +14,12 @@ const Progress = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="ss6eq4o"
+    data-oid=":ya2grr"
   >
     <ProgressPrimitive.Indicator
       className="h-full w-full flex-1 bg-primary transition-all"
       style={{ transform: `translateX(-${100 - (value || 0)}%)` }}
-      data-oid="ae5pe-1"
+      data-oid=".3o7ss_"
     />
   </ProgressPrimitive.Root>
 ));

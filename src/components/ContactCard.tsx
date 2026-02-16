@@ -8,23 +8,23 @@ interface ContactCardProps {
 
 export function ContactCard({ title, location, email }: ContactCardProps) {
   return (
-    <div className="contact-item" data-oid="35.5i_p">
-      <h3 className="font-bold text-primary" data-oid="rl9-18v">
+    <div className="contact-item" data-oid="v99eh4q">
+      <h3 className="font-bold text-primary" data-oid="appj69z">
         {title}
       </h3>
       <p
         className="text-muted-foreground text-sm flex items-center gap-2 mt-1"
-        data-oid="37z990f"
+        data-oid="ini3maj"
       >
-        <MapPin size={14} data-oid="59:zkyr" />
+        <MapPin size={14} data-oid="npaz-52" />
         {location}
       </p>
       <a
         href={`mailto:${email}`}
         className="text-primary hover:text-secondary transition-colors text-sm flex items-center gap-2 mt-1"
-        data-oid="t6:0z2w"
+        data-oid="-sukx1-"
       >
-        <Mail size={14} data-oid="jndxjuf" />
+        <Mail size={14} data-oid="yr6ttke" />
         {email}
       </a>
     </div>

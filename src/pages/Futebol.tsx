@@ -55,21 +55,21 @@ const futebolSubpages = [
 
 const Futebol = () => {
   return (
-    <Layout data-oid="t-6:nws">
+    <Layout data-oid="--2mbrc">
       <PageHero
         title="Futebol"
         subtitle="Campo de Jogos do Pragal"
         image={heroFutebol}
-        data-oid="q7zo5dx"
+        data-oid="1zkzzus"
       />
 
-      <section className="py-12 md:py-16" data-oid="dsk2oxm">
-        <div className="container" data-oid="x1c:kla">
+      <section className="py-12 md:py-16" data-oid="wmetb5n">
+        <div className="container" data-oid="a7uhz9d">
           <div
             className="max-w-3xl mx-auto text-center mb-12"
-            data-oid="2zlikn3"
+            data-oid="l.hdmo1"
           >
-            <p className="text-lg text-muted-foreground" data-oid="n.hz5.5">
+            <p className="text-lg text-muted-foreground" data-oid="ph87_4n">
               A secção de futebol do Almada Atlético Clube é uma das mais
               emblemáticas do clube, com uma longa história de formação de
               atletas e competição a nível distrital e nacional.
@@ -78,13 +78,13 @@ const Futebol = () => {
 
           <div
             className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"
-            data-oid="ay2k475"
+            data-oid="bxhq9b_"
           >
             {futebolSubpages.map((subpage) => (
               <SubpageCard
                 key={subpage.title}
                 {...subpage}
-                data-oid="jgcd9zx"
+                data-oid="sgp1jo8"
               />
             ))}
           </div>
@@ -92,17 +92,17 @@ const Futebol = () => {
           {/* Contact CTA */}
           <div
             className="mt-16 bg-primary rounded-lg p-8 text-center"
-            data-oid="m15utxa"
+            data-oid="h5ggf4w"
           >
             <h2
               className="text-2xl md:text-3xl font-bold text-primary-foreground mb-4"
-              data-oid="j6wrc8d"
+              data-oid=":qg_rkx"
             >
               Queres fazer parte da equipa?
             </h2>
             <p
               className="text-primary-foreground/80 mb-6 max-w-xl mx-auto"
-              data-oid="temxvrf"
+              data-oid="spa:20m"
             >
               Contacta-nos para saber mais sobre inscrições, treinos e como te
               podes juntar à família do futebol do Almada AC.
@@ -110,7 +110,7 @@ const Futebol = () => {
             <a
               href="mailto:futebol.almadaatleticoclube@gmail.com"
               className="inline-block bg-secondary text-secondary-foreground px-8 py-3 rounded-md font-semibold hover:bg-secondary/90 transition-colors"
-              data-oid="_8dy803"
+              data-oid="16qqxob"
             >
               Junta-te à Equipa!
             </a>

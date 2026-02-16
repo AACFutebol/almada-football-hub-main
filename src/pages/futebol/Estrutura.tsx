@@ -4,32 +4,32 @@ import heroFutebol from "@/assets/hero-futebol.jpg";
 import { Target, Eye, Heart, Users } from "lucide-react";
 const Estrutura = () => {
   return (
-    <Layout data-oid=".q6.196">
+    <Layout data-oid="t:pxe._">
       <PageHero
         title="Estrutura"
         subtitle="Missão, Visão, Valores e Organização"
         image={heroFutebol}
-        data-oid="xokqqvi"
+        data-oid="cojp0y6"
       />
 
-      <section className="py-12 md:py-16" data-oid="9i6p9l1">
-        <div className="container" data-oid="2:jdf:-">
+      <section className="py-12 md:py-16" data-oid="ziwlbuc">
+        <div className="container" data-oid="ccrc6_7" key="olk-wpmX">
           {/* Missão */}
-          <div className="max-w-4xl mx-auto mb-16" data-oid=".gwjdki">
-            <div className="flex items-center gap-3 mb-6" data-oid="qqotsv1">
-              <div className="bg-primary p-3 rounded-lg" data-oid="3fa.kfo">
+          <div className="max-w-4xl mx-auto mb-16" data-oid="zou-481">
+            <div className="flex items-center gap-3 mb-6" data-oid="2q9enbe">
+              <div className="bg-primary p-3 rounded-lg" data-oid="a-o7ir:">
                 <Target
                   className="h-6 w-6 text-primary-foreground"
-                  data-oid="r:oxnjm"
+                  data-oid="w4ih7wl"
                 />
               </div>
-              <h2 className="text-2xl md:text-3xl font-bold" data-oid="9.yn60_">
+              <h2 className="text-2xl md:text-3xl font-bold" data-oid="cfd1tsc">
                 Missão
               </h2>
             </div>
             <p
               className="text-lg text-muted-foreground leading-relaxed"
-              data-oid="n642:56"
+              data-oid="u_ewwjt"
             >
               Promover e desenvolver o futebol de formação como instrumento
               educativo, social e desportivo, assegurando um ambiente de
@@ -40,21 +40,21 @@ const Estrutura = () => {
           </div>
 
           {/* Visão */}
-          <div className="max-w-4xl mx-auto mb-16" data-oid="u:dhtv7">
-            <div className="flex items-center gap-3 mb-6" data-oid="o1qn0u_">
-              <div className="bg-secondary p-3 rounded-lg" data-oid="vlznjyi">
+          <div className="max-w-4xl mx-auto mb-16" data-oid="t7gku3z">
+            <div className="flex items-center gap-3 mb-6" data-oid="zz6k59:">
+              <div className="bg-secondary p-3 rounded-lg" data-oid="jtjx5ap">
                 <Eye
                   className="h-6 w-6 text-secondary-foreground"
-                  data-oid="u2q9k:u"
+                  data-oid="-8h9a8w"
                 />
               </div>
-              <h2 className="text-2xl md:text-3xl font-bold" data-oid="r__.i7b">
+              <h2 className="text-2xl md:text-3xl font-bold" data-oid="8g8hhik">
                 Visão
               </h2>
             </div>
             <p
               className="text-lg text-muted-foreground leading-relaxed"
-              data-oid="7qyvpsy"
+              data-oid="23sljvg"
             >
               Ser reconhecido como entidade formadora de referência, pela
               qualidade do seu trabalho técnico, pedagógico e humano. O Almada
@@ -65,21 +65,21 @@ const Estrutura = () => {
           </div>
 
           {/* Valores */}
-          <div className="max-w-4xl mx-auto mb-16" data-oid="p63xb2i">
-            <div className="flex items-center gap-3 mb-6" data-oid="5rf.aq0">
-              <div className="bg-accent p-3 rounded-lg" data-oid="tv0lzfc">
+          <div className="max-w-4xl mx-auto mb-16" data-oid="jt_rhp8">
+            <div className="flex items-center gap-3 mb-6" data-oid="v5cplur">
+              <div className="bg-accent p-3 rounded-lg" data-oid="x7uj4wj">
                 <Heart
                   className="h-6 w-6 text-accent-foreground"
-                  data-oid="pgrmu2w"
+                  data-oid="ui186c0"
                 />
               </div>
-              <h2 className="text-2xl md:text-3xl font-bold" data-oid="x2x-d27">
+              <h2 className="text-2xl md:text-3xl font-bold" data-oid="js2byak">
                 Valores
               </h2>
             </div>
             <div
               className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
-              data-oid="h50jx1x"
+              data-oid="v3v0sg-"
             >
               {[
                 {
@@ -112,96 +112,94 @@ const Estrutura = () => {
                 <div
                   key={valor.title}
                   className="bg-card p-6 rounded-lg border"
-                  data-oid="hbum452"
+                  data-oid="k96tyae"
                 >
-                  <h3 className="font-bold text-lg mb-2" data-oid="6nkp0vp">
+                  <h3 className="font-bold text-lg mb-2" data-oid="tnchewm">
                     {valor.title}
                   </h3>
-                  <p className="text-muted-foreground" data-oid="h9_f5fh">
-                    {valor.description}
-                  </p>
+                  <p data-oid="75b-1oq"></p>
                 </div>
               ))}
             </div>
           </div>
 
           {/* Estrutura e Organização */}
-          <div className="max-w-4xl mx-auto mb-16" data-oid=".ght9a:">
-            <div className="flex items-center gap-3 mb-6" data-oid="0pb96yy">
-              <div className="bg-primary p-3 rounded-lg" data-oid="hu9f-ix">
+          <div className="max-w-4xl mx-auto mb-16" data-oid="r20mclm">
+            <div className="flex items-center gap-3 mb-6" data-oid="4ujk-su">
+              <div className="bg-primary p-3 rounded-lg" data-oid="f5_ftzx">
                 <Users
                   className="h-6 w-6 text-primary-foreground"
-                  data-oid="ecszdz1"
+                  data-oid="ofpo.ul"
                 />
               </div>
-              <h2 className="text-2xl md:text-3xl font-bold" data-oid="2y2k0da">
+              <h2 className="text-2xl md:text-3xl font-bold" data-oid="_ou2q1k">
                 Estrutura e Organização
               </h2>
             </div>
-            <div className="grid md:grid-cols-2 gap-6" data-oid="94aqqya">
-              <div className="bg-card p-6 rounded-lg border" data-oid="xk.9nhk">
+            <div className="grid md:grid-cols-2 gap-6" data-oid="_.yekj8">
+              <div className="bg-card p-6 rounded-lg border" data-oid="r-.n:gy">
                 <h3
                   className="font-bold text-xl mb-4 text-primary"
-                  data-oid="-88hmhm"
+                  data-oid="mw0z2fp"
                 >
                   Direção da Secção
                 </h3>
-                <ul className="space-y-3" data-oid="z.crn37">
-                  <li className="flex justify-between" data-oid="drf5d5r">
-                    <span className="text-muted-foreground" data-oid="ssish29">
+                <ul className="space-y-3" data-oid=":e8bbnn">
+                  <li className="flex justify-between" data-oid="_pnco1b">
+                    <span className="text-muted-foreground" data-oid="vp852.:">
                       Coordenador Geral
                     </span>
-                    <span className="font-medium" data-oid="kp21bui">
+                    <span className="font-medium" data-oid="r_m8qq3">
                       A definir
                     </span>
                   </li>
-                  <li className="flex justify-between" data-oid="kpi8orw">
-                    <span className="text-muted-foreground" data-oid="qv-vh0:">
+                  <li className="flex justify-between" data-oid="adv1_5y">
+                    <span className="text-muted-foreground" data-oid="thgw6f9">
                       Diretor Técnico
                     </span>
-                    <span className="font-medium" data-oid="c1q34-w">
+                    <span className="font-medium" data-oid="9br-jo5">
                       A definir
                     </span>
                   </li>
-                  <li className="flex justify-between" data-oid="f-nhgry">
-                    <span className="text-muted-foreground" data-oid="vu4960n">
+                  <li className="flex justify-between" data-oid="bl_st9z">
+                    <span className="text-muted-foreground" data-oid="_l:2sub">
                       Coordenador Formação
                     </span>
-                    <span className="font-medium" data-oid="vb451-w">
+                    <span className="font-medium" data-oid="exah4hz">
                       A definir
                     </span>
                   </li>
                 </ul>
               </div>
-              <div className="bg-card p-6 rounded-lg border" data-oid="5ao-0sm">
+              <div className="bg-card p-6 rounded-lg border" data-oid="6fwur5k">
                 <h3
                   className="font-bold text-xl mb-4 text-primary"
-                  data-oid="07ar67a"
+                  data-oid="rfitv_7"
                 >
                   Equipa Técnica
                 </h3>
-                <ul className="space-y-3" data-oid="aq75z7x">
-                  <li className="flex justify-between" data-oid=".0xilxj">
-                    <span className="text-muted-foreground" data-oid="5fp2y6e">
+                <ul className="space-y-3" data-oid="4xb4ji7">
+                  <li className="flex justify-between" data-oid=":6knbm1">
+                    <span className="text-muted-foreground" data-oid="0:ridif">
                       Treinador Principal
                     </span>
-                    <span className="font-medium" data-oid="4w7e4-k">
+                    <span className="font-medium" data-oid="y-yc34b">
                       A definir
                     </span>
                   </li>
-                  <li className="flex justify-between" data-oid="uqpq1ip">
-                    <span className="text-muted-foreground" data-oid="uhj:yot">
+                  <li className="flex justify-between" data-oid="01w60wd">
+                    <span className="text-muted-foreground" data-oid="3yxt2az">
                       Treinador Adjunto
                     </span>
-                    <span className="font-medium" data-oid="c7ellew">
+                    <span className="font-medium" data-oid="6:bc2or">
                       A definir
                     </span>
                   </li>
-                  <li className="flex justify-between" data-oid="nfhj875">
-                    <span className="text-muted-foreground" data-oid="kshg9:5">
+                  <li className="flex justify-between" data-oid="stb2pnw">
+                    <span className="text-muted-foreground" data-oid="40.fmvf">
                       Preparador Físico
                     </span>
-                    <span className="font-medium" data-oid="8sl9s1n">
+                    <span className="font-medium" data-oid="0-gna5m">
                       A definir
                     </span>
                   </li>
@@ -211,19 +209,19 @@ const Estrutura = () => {
           </div>
 
           {/* Objectivos Estratégicos */}
-          <div className="max-w-4xl mx-auto mb-16" data-oid="zu03-7m">
-            <div className="flex items-center gap-3 mb-6" data-oid="-3tfl8:">
-              <div className="bg-secondary p-3 rounded-lg" data-oid="ua00yfd">
+          <div className="max-w-4xl mx-auto mb-16" data-oid="vbtn886">
+            <div className="flex items-center gap-3 mb-6" data-oid="eha_ayd">
+              <div className="bg-secondary p-3 rounded-lg" data-oid="itp.p4g">
                 <Target
                   className="h-6 w-6 text-secondary-foreground"
-                  data-oid="owjt_h7"
+                  data-oid="x_7xi3g"
                 />
               </div>
-              <h2 className="text-2xl md:text-3xl font-bold" data-oid="v6tf::e">
+              <h2 className="text-2xl md:text-3xl font-bold" data-oid="gib5fgr">
                 Objectivos Estratégicos
               </h2>
             </div>
-            <div className="grid sm:grid-cols-2 gap-6" data-oid="y6elqd-">
+            <div className="grid sm:grid-cols-2 gap-6" data-oid="q6lq64m">
               {[
                 "Promover a formação integral dos jovens atletas",
                 "Garantir competitividade em todos os escalões",
@@ -235,15 +233,15 @@ const Estrutura = () => {
                 <div
                   key={index}
                   className="flex items-start gap-3 bg-card p-4 rounded-lg border"
-                  data-oid="mmek:c8"
+                  data-oid="v:m5je9"
                 >
                   <span
                     className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                    data-oid="2l9y1m-"
+                    data-oid="h90bh:5"
                   >
                     {index + 1}
                   </span>
-                  <p className="text-muted-foreground" data-oid="_:m2l5p">
+                  <p className="text-muted-foreground" data-oid="c59gqqr">
                     {objetivo}
                   </p>
                 </div>
@@ -252,28 +250,28 @@ const Estrutura = () => {
           </div>
 
           {/* Bandeira da Ética */}
-          <div className="max-w-4xl mx-auto mb-16" data-oid="6t:8v22">
-            <div className="flex items-center gap-3 mb-6" data-oid="ir2ts3v">
-              <div className="bg-accent p-3 rounded-lg" data-oid=".tui5oz">
+          <div className="max-w-4xl mx-auto mb-16" data-oid="ek2u50n">
+            <div className="flex items-center gap-3 mb-6" data-oid="7.t_x9v">
+              <div className="bg-accent p-3 rounded-lg" data-oid="7j2k11v">
                 <Heart
                   className="h-6 w-6 text-accent-foreground"
-                  data-oid="ub9c.jk"
+                  data-oid="1.6_6pa"
                 />
               </div>
-              <h2 className="text-2xl md:text-3xl font-bold" data-oid="p.pmkoi">
+              <h2 className="text-2xl md:text-3xl font-bold" data-oid="li-smrt">
                 Bandeira da Ética
               </h2>
             </div>
-            <div className="bg-card p-8 rounded-lg border" data-oid="0jsv-j.">
+            <div className="bg-card p-8 rounded-lg border" data-oid="89om80f">
               <p
                 className="text-lg text-muted-foreground leading-relaxed mb-6"
-                data-oid="n65f:wt"
+                data-oid="c:7mbq6"
               >
                 O Almada Atlético Clube assume o compromisso de promover os
                 valores éticos no desporto, defendendo o fair play, o respeito e
                 a integridade em todas as competições e atividades.
               </p>
-              <div className="grid sm:grid-cols-2 gap-4" data-oid="o861bgy">
+              <div className="grid sm:grid-cols-2 gap-4" data-oid="rbl3ir-">
                 {[
                   "Respeito pelos adversários e árbitros",
                   "Combate à violência no desporto",
@@ -283,14 +281,14 @@ const Estrutura = () => {
                   <div
                     key={index}
                     className="flex items-center gap-2"
-                    data-oid="wuxvhxh"
+                    data-oid="bt6ckw_"
                   >
                     <div
                       className="w-2 h-2 bg-primary rounded-full"
-                      data-oid="qvh85tq"
+                      data-oid="_fl5f71"
                     />
 
-                    <span className="text-muted-foreground" data-oid="0vv9zs.">
+                    <span className="text-muted-foreground" data-oid="7_9xx.p">
                       {item}
                     </span>
                   </div>
@@ -300,58 +298,58 @@ const Estrutura = () => {
           </div>
 
           {/* Manual de Acolhimento e Boas Práticas */}
-          <div className="max-w-4xl mx-auto" data-oid="bnl4mzz">
-            <div className="flex items-center gap-3 mb-6" data-oid="ks14lhg">
-              <div className="bg-primary p-3 rounded-lg" data-oid="x_2mval">
+          <div className="max-w-4xl mx-auto" data-oid="mzkwzx0">
+            <div className="flex items-center gap-3 mb-6" data-oid="fkivnrc">
+              <div className="bg-primary p-3 rounded-lg" data-oid="e7w:p.7">
                 <Users
                   className="h-6 w-6 text-primary-foreground"
-                  data-oid="fynvcsj"
+                  data-oid="t_wy:98"
                 />
               </div>
-              <h2 className="text-2xl md:text-3xl font-bold" data-oid="kca3jod">
+              <h2 className="text-2xl md:text-3xl font-bold" data-oid="bzyh4lv">
                 Manual de Acolhimento e Boas Práticas
               </h2>
             </div>
-            <div className="bg-card p-8 rounded-lg border" data-oid=".xw3t02">
+            <div className="bg-card p-8 rounded-lg border" data-oid="i6-j6:p">
               <p
                 className="text-lg text-muted-foreground leading-relaxed mb-6"
-                data-oid="q8otxyh"
+                data-oid="mzdttw:"
               >
                 O Manual de Acolhimento e Boas Práticas do Almada Atlético Clube
                 estabelece as normas e procedimentos que orientam a conduta de
                 todos os membros da secção de futebol.
               </p>
-              <div className="grid md:grid-cols-3 gap-6" data-oid="8vtihcl">
-                <div className="text-center p-4" data-oid="r:.o508">
-                  <h3 className="font-bold text-lg mb-2" data-oid="2orfo:p">
+              <div className="grid md:grid-cols-3 gap-6" data-oid="v3yvltz">
+                <div className="text-center p-4" data-oid="kqj1gi2">
+                  <h3 className="font-bold text-lg mb-2" data-oid="y0sasak">
                     Atletas
                   </h3>
                   <p
                     className="text-sm text-muted-foreground"
-                    data-oid="f:l4b1b"
+                    data-oid="w07bvhb"
                   >
                     Direitos, deveres e regras de conduta para todos os
                     jogadores
                   </p>
                 </div>
-                <div className="text-center p-4" data-oid="q5a5cn:">
-                  <h3 className="font-bold text-lg mb-2" data-oid="dvkqonf">
+                <div className="text-center p-4" data-oid="sv2oesh">
+                  <h3 className="font-bold text-lg mb-2" data-oid="py7q3i7">
                     Pais e Encarregados
                   </h3>
                   <p
                     className="text-sm text-muted-foreground"
-                    data-oid="okq44bp"
+                    data-oid=".dykz_0"
                   >
                     Orientações para o acompanhamento responsável dos atletas
                   </p>
                 </div>
-                <div className="text-center p-4" data-oid="ghpi_71">
-                  <h3 className="font-bold text-lg mb-2" data-oid="ob364gz">
+                <div className="text-center p-4" data-oid="s:i9w9f">
+                  <h3 className="font-bold text-lg mb-2" data-oid="9nbw2bl">
                     Treinadores
                   </h3>
                   <p
                     className="text-sm text-muted-foreground"
-                    data-oid="oc61gte"
+                    data-oid="k024z3s"
                   >
                     Código de conduta e responsabilidades da equipa técnica
                   </p>

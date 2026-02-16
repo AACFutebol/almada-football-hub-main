@@ -32,81 +32,81 @@ const noticias = [
 
 const Noticias = () => {
   return (
-    <Layout data-oid="qnh.jxs">
+    <Layout data-oid="4kjqnc-">
       <PageHero
         title="Notícias"
         subtitle="Futebol"
         image={heroFutebol}
-        data-oid="97esi5x"
+        data-oid="n01f8yr"
       />
 
-      <section className="py-12 md:py-16" data-oid=":pe8eqc">
-        <div className="container" data-oid="_dfx41g">
+      <section className="py-12 md:py-16" data-oid="ksi_b-8">
+        <div className="container" data-oid="iu0oxqv">
           <Link
             to="/futebol"
             className="inline-flex items-center gap-2 text-primary hover:text-secondary transition-colors mb-8"
-            data-oid="h8q8zrm"
+            data-oid="w157mia"
           >
-            <ChevronLeft size={20} data-oid="4m2v805" />
+            <ChevronLeft size={20} data-oid="3zgjj-9" />
             Voltar ao Futebol
           </Link>
 
           <div
             className="max-w-3xl mx-auto text-center mb-12"
-            data-oid="hrpdz86"
+            data-oid="09c6a34"
           >
             <div
               className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4"
-              data-oid="6y7:gyw"
+              data-oid=":judvtm"
             >
-              <Newspaper className="w-8 h-8 text-primary" data-oid="pfzi_.." />
+              <Newspaper className="w-8 h-8 text-primary" data-oid="xxgv6_w" />
             </div>
-            <h2 className="section-title mb-4" data-oid="-6q8hd9">
+            <h2 className="section-title mb-4" data-oid="p5d9qzy">
               Últimas Notícias
             </h2>
-            <p className="text-muted-foreground" data-oid="ny:-lxx">
+            <p className="text-muted-foreground" data-oid="xow8grw">
               Acompanha as últimas novidades da secção de futebol do Almada AC.
             </p>
           </div>
 
           <div
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
-            data-oid="ubf91v0"
+            data-oid="mpnlloy"
           >
             {noticias.map((noticia, index) => (
               <article
                 key={index}
                 className="bg-card rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow group cursor-pointer"
-                data-oid="sgp1hmr"
+                data-oid="qr30jif"
               >
                 <div
                   className="relative h-48 overflow-hidden"
-                  data-oid="gs9hxyc"
+                  data-oid=":ph59on"
                 >
                   <img
                     src={noticia.image}
                     alt={noticia.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    data-oid=".9804_5"
+                    data-oid="oclop6k"
                   />
                 </div>
-                <div className="p-5" data-oid="s093gek">
+                <div className="p-5" data-oid="h7k0rds">
                   <div
                     className="flex items-center gap-2 text-xs text-muted-foreground mb-3"
-                    data-oid="emrvfdl"
+                    data-oid="n.9yogy"
                   >
-                    <Calendar size={12} data-oid="v_.l_k2" />
-                    <span data-oid="2v_o0wr">{noticia.date}</span>
+                    <Calendar size={12} data-oid="de.7f2h" />
+                    <span data-oid="u98vs2b">{noticia.date}</span>
                   </div>
                   <h3
                     className="font-bold text-foreground group-hover:text-primary transition-colors mb-2"
-                    data-oid="fvwcqrb"
+                    data-oid="x-d.q8g"
                   >
                     {noticia.title}
                   </h3>
                   <p
                     className="text-sm text-muted-foreground line-clamp-2"
-                    data-oid="ivgvh9."
+                    data-oid="pu4ow_p"
                   >
                     {noticia.excerpt}
                   </p>
@@ -116,17 +116,17 @@ const Noticias = () => {
           </div>
 
           {/* Social CTA */}
-          <div className="mt-12 text-center" data-oid="0_qikz9">
-            <p className="text-muted-foreground mb-4" data-oid="5a.pz:4">
+          <div className="mt-12 text-center" data-oid="hax2na5">
+            <p className="text-muted-foreground mb-4" data-oid="wb4pp2g">
               Para mais notícias, segue-nos nas redes sociais!
             </p>
-            <div className="flex justify-center gap-4" data-oid="x44cia:">
+            <div className="flex justify-center gap-4" data-oid="4krohnj">
               <a
                 href="https://www.facebook.com/almadaatleticoclube"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-primary text-primary-foreground px-6 py-2 rounded-md font-medium hover:bg-secondary hover:text-secondary-foreground transition-colors"
-                data-oid="ryh6qec"
+                data-oid="k9:yjoi"
               >
                 Facebook
               </a>
@@ -135,7 +135,7 @@ const Noticias = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-primary text-primary-foreground px-6 py-2 rounded-md font-medium hover:bg-secondary hover:text-secondary-foreground transition-colors"
-                data-oid="4zg-1gu"
+                data-oid="ns.5xx_"
               >
                 Instagram
               </a>
