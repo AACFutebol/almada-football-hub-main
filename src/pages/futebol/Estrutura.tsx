@@ -126,7 +126,7 @@ const Estrutura = () => {
                     data-oid="75b-1oq"
                     key="olk-qaQf"
                   >
-                    utilizar os recursos do clube de forma responsável.
+                    atuar com lealdade, transparência e justiça;
                   </p>
                 </div>
               ))}
