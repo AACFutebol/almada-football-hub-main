@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 96%;
+    --foreground: 222 47% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 15%;
+
+    --primary: 230 70% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 100% 50%;
+    --secondary-foreground: 222 47% 15%;
+
+    --muted: 210 20% 92%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 45 100% 50%;
+    --accent-foreground: 222 47% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 85%;
+    --input: 214 32% 91%;
+    --ring: 230 70% 25%;
+
+    --radius: 0.5rem;
+
+    /* Custom club colors */
+    --club-navy: 230 70% 25%;
+    --club-gold: 45 100% 50%;
+    --club-light: 210 20% 96%;
+
+    --sidebar-background: 230 70% 20%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 45 100% 50%;
+    --sidebar-primary-foreground: 222 47% 15%;
+    --sidebar-accent: 230 70% 30%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 230 70% 35%;
+    --sidebar-ring: 45 100% 50%;
+  }
+
+  .dark {
+    --background: 222 47% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 45 100% 50%;
+    --primary-foreground: 222 47% 15%;
+
+    --secondary: 230 70% 30%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 45 100% 50%;
+    --accent-foreground: 222 47% 15%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 45 100% 50%;
+
+    --club-navy: 230 70% 35%;
+    --club-gold: 45 100% 50%;
+    --club-light: 210 20% 96%;
+
+    --sidebar-background: 230 70% 12%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 45 100% 50%;
+    --sidebar-primary-foreground: 222 47% 15%;
+    --sidebar-accent: 230 70% 20%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 230 70% 25%;
+    --sidebar-ring: 45 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply text-primary-foreground transition-colors font-medium;
+  }
+
+  .nav-link:hover {
+    color: hsl(var(--secondary));
+  }
+
+  .nav-link-active {
+    color: hsl(var(--secondary));
+  }
+
+  .card-sport {
+    @apply relative overflow-hidden rounded-lg cursor-pointer;
+    aspect-ratio: 4/3;
+  }
+
+  .card-sport-overlay {
+    @apply absolute inset-0 flex flex-col justify-end p-6 transition-all;
+    background: linear-gradient(to top, hsl(var(--primary) / 0.9), hsl(var(--primary) / 0.4), transparent);
+  }
+
+  .card-sport:hover .card-sport-overlay {
+    background: linear-gradient(to top, hsl(var(--primary) / 0.95), hsl(var(--primary) / 0.5), transparent);
+  }
+
+  .section-title {
+    @apply text-3xl font-bold text-primary;
+  }
+
+  @media (min-width: 768px) {
+    .section-title {
+      @apply text-4xl;
+    }
+  }
+
+  .contact-item {
+    @apply pl-4 py-2;
+    border-left: 4px solid hsl(var(--secondary));
+  }
+}
