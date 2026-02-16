@@ -252,30 +252,98 @@ const Estrutura = () => {
               </h2>
             </div>
             <div className="grid sm:grid-cols-2 gap-6" data-oid="q6lq64m">
-              {[
-                "Promover a formação integral dos jovens atletas",
-                "Garantir competitividade em todos os escalões",
-                "Fortalecer a ligação com a comunidade local",
-                "Desenvolver parcerias estratégicas sustentáveis",
-                "Melhorar continuamente as infraestruturas",
-                "Fomentar uma cultura de excelência desportiva",
-              ].map((objetivo, index) => (
-                <div
-                  key={index}
-                  className="flex items-start gap-3 bg-card p-4 rounded-lg border"
-                  data-oid="v:m5je9"
+              <div
+                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
+                data-oid="v:m5je9"
+              >
+                <span
+                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
+                  data-oid="h90bh:5"
                 >
-                  <span
-                    className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                    data-oid="h90bh:5"
-                  >
-                    {index + 1}
-                  </span>
-                  <p className="text-muted-foreground" data-oid="c59gqqr">
-                    {objetivo}
-                  </p>
-                </div>
-              ))}
+                  1
+                </span>
+                <p className="text-muted-foreground" data-oid="c59gqqr">
+                  1. Formação Desportiva Garantir treinos de qualidade,
+                  adaptados à idade e ao nível competitivo;Promover a evolução
+                  técnica e tática dos atletas;Formar jogadores preparados para
+                  integrar equipas seniores.
+                </p>
+              </div>
+
+              <div
+                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
+                data-oid="v:m5je9-2"
+              >
+                <span
+                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
+                  data-oid="h90bh:5-2"
+                >
+                  2
+                </span>
+                <p className="text-muted-foreground" data-oid="c59gqqr-2">
+                  Garantir competitividade em todos os escalões
+                </p>
+              </div>
+
+              <div
+                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
+                data-oid="v:m5je9-3"
+              >
+                <span
+                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
+                  data-oid="h90bh:5-3"
+                >
+                  3
+                </span>
+                <p className="text-muted-foreground" data-oid="c59gqqr-3">
+                  Fortalecer a ligação com a comunidade local
+                </p>
+              </div>
+
+              <div
+                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
+                data-oid="v:m5je9-4"
+              >
+                <span
+                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
+                  data-oid="h90bh:5-4"
+                >
+                  4
+                </span>
+                <p className="text-muted-foreground" data-oid="c59gqqr-4">
+                  Desenvolver parcerias estratégicas sustentáveis
+                </p>
+              </div>
+
+              <div
+                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
+                data-oid="v:m5je9-5"
+              >
+                <span
+                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
+                  data-oid="h90bh:5-5"
+                >
+                  5
+                </span>
+                <p className="text-muted-foreground" data-oid="c59gqqr-5">
+                  Melhorar continuamente as infraestruturas
+                </p>
+              </div>
+
+              <div
+                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
+                data-oid="v:m5je9-6"
+              >
+                <span
+                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
+                  data-oid="h90bh:5-6"
+                >
+                  6
+                </span>
+                <p className="text-muted-foreground" data-oid="c59gqqr-6">
+                  Fomentar uma cultura de excelência desportiva
+                </p>
+              </div>
             </div>
           </div>
 
