@@ -263,10 +263,14 @@ const Estrutura = () => {
                   1
                 </span>
                 <p className="text-muted-foreground" data-oid="c59gqqr">
-                  1. Formação Desportiva Garantir treinos de qualidade,
-                  adaptados à idade e ao nível competitivo;Promover a evolução
-                  técnica e tática dos atletas;Formar jogadores preparados para
-                  integrar equipas seniores.
+                  1. Formação Desportiva
+                  <br data-oid="c.q0y8i" />
+                  a) Garantir treinos de qualidade, adaptados à idade e ao nível
+                  competitivo;
+                  <br data-oid="h8oqk1-" />
+                  b) Promover a evolução técnica e tática dos atletas;
+                  <br data-oid="m24v54-" />
+                  c) Formar jogadores preparados para integrar equipas seniores.
                 </p>
               </div>
 
