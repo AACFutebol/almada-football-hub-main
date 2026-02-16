@@ -13,7 +13,7 @@ const Estrutura = () => {
       />
 
       <section className="py-12 md:py-16" data-oid="ziwlbuc">
-        <div className="container" data-oid="ccrc6_7" key="olk-wpmX">
+        <div className="container h-[2582px]" data-oid="ccrc6_7" key="olk-wpmX">
           {/* Missão */}
           <div className="max-w-4xl mx-auto mb-16" data-oid="zou-481">
             <div className="flex items-center gap-3 mb-6" data-oid="2q9enbe">
@@ -81,55 +81,75 @@ const Estrutura = () => {
               className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
               data-oid="v3v0sg-"
             >
-              {[
-                {
-                  title: "Ética e integridade",
-                  description:
-                    "Pelos adversários, árbitros, colegas e pelo jogo.",
-                },
-                {
-                  title: "Disciplina e responsabilidade",
-                  description:
-                    "Empenho total em todos os treinos e competições.",
-                },
-                {
-                  title: "Trabalho em equipa",
-                  description: "Competir com lealdade e espírito desportivo.",
-                },
-                {
-                  title: "Respeito",
-                  description: "Unidos somos mais fortes.",
-                },
-                {
-                  title: "Esforço e compromisso",
-                  description: "Aprender sempre, com vitórias e derrotas.",
-                },
-                {
-                  title: "Sustentabilidade",
-                  description: "Amor pelo clube e pelo futebol.",
-                },
-              ].map((valor) => (
-                <div
-                  key={valor.title}
-                  className="bg-card p-6 rounded-lg border"
-                  data-oid="k96tyae"
-                >
-                  <h3
-                    className="font-bold text-lg mb-2"
-                    data-oid="tnchewm"
-                    key="olk-T7sF"
-                  >
-                    {valor.title}
-                  </h3>
-                  <p
-                    className="text-muted-foreground"
-                    data-oid="75b-1oq"
-                    key="olk-qaQf"
-                  >
-                    atuar com lealdade, transparência e justiça;
-                  </p>
-                </div>
-              ))}
+              <div className="bg-card p-6 rounded-lg border" data-oid="k96tyae">
+                <h3 className="font-bold text-lg mb-2" data-oid="tnchewm">
+                  Ética e integridade
+                </h3>
+                <p className="text-muted-foreground" data-oid="75b-1oq">
+                  atuar com lealdade, transparência e justiça;
+                </p>
+              </div>
+
+              <div
+                className="bg-card p-6 rounded-lg border"
+                data-oid="k96tyae-2"
+              >
+                <h3 className="font-bold text-lg mb-2" data-oid="tnchewm-2">
+                  Disciplina e responsabilidade
+                </h3>
+                <p className="text-muted-foreground" data-oid="75b-1oq-2">
+                  cumprir horários, regras e compromissos;
+                </p>
+              </div>
+
+              <div
+                className="bg-card p-6 rounded-lg border"
+                data-oid="k96tyae-3"
+              >
+                <h3 className="font-bold text-lg mb-2" data-oid="tnchewm-3">
+                  Trabalho em equipa
+                </h3>
+                <p className="text-muted-foreground" data-oid="75b-1oq-3">
+                  valorizar o grupo acima do individual;
+                </p>
+              </div>
+
+              <div
+                className="bg-card p-6 rounded-lg border"
+                data-oid="k96tyae-4"
+              >
+                <h3 className="font-bold text-lg mb-2" data-oid="tnchewm-4">
+                  Respeito
+                </h3>
+                <p className="text-muted-foreground" data-oid="75b-1oq-4">
+                  tratar colegas, treinadores, árbitros e adversários com
+                  urbanidade;
+                </p>
+              </div>
+
+              <div
+                className="bg-card p-6 rounded-lg border"
+                data-oid="k96tyae-5"
+              >
+                <h3 className="font-bold text-lg mb-2" data-oid="tnchewm-5">
+                  Esforço e compromisso
+                </h3>
+                <p className="text-muted-foreground" data-oid="75b-1oq-5">
+                  procurar sempre dar o melhor de si;
+                </p>
+              </div>
+
+              <div
+                className="bg-card p-6 rounded-lg border"
+                data-oid="k96tyae-6"
+              >
+                <h3 className="font-bold text-lg mb-2" data-oid="tnchewm-6">
+                  Sustentabilidade
+                </h3>
+                <p className="text-muted-foreground" data-oid="75b-1oq-6">
+                  utilizar os recursos do clube de forma responsável.
+                </p>
+              </div>
             </div>
           </div>
 
