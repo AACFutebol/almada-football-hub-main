@@ -126,7 +126,7 @@ const Estrutura = () => {
                     data-oid="75b-1oq"
                     key="olk-qaQf"
                   >
-                    {valor.description}
+                    utilizar os recursos do clube de forma responsável.
                   </p>
                 </div>
               ))}
