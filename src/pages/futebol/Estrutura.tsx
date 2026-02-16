@@ -285,7 +285,14 @@ const Estrutura = () => {
                   2
                 </span>
                 <p className="text-muted-foreground" data-oid="c59gqqr-2">
-                  Garantir competitividade em todos os escalões
+                  2. Formação Humana e Social
+                  <br data-oid="e4oxu3t" />
+                  a) Desenvolver o sentido de responsabilidade e autonomia;
+                  <br data-oid="-4508:6" />
+                  b) Encorajar o respeito pelas regras e pela comunidade;
+                  <br data-oid="9ld2_b:" />
+                  c) Combater comportamentos de exclusão, discriminação ou
+                  violência.
                 </p>
               </div>
 
