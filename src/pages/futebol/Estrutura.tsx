@@ -114,10 +114,20 @@ const Estrutura = () => {
                   className="bg-card p-6 rounded-lg border"
                   data-oid="k96tyae"
                 >
-                  <h3 className="font-bold text-lg mb-2" data-oid="tnchewm">
+                  <h3
+                    className="font-bold text-lg mb-2"
+                    data-oid="tnchewm"
+                    key="olk-T7sF"
+                  >
                     {valor.title}
                   </h3>
-                  <p data-oid="75b-1oq"></p>
+                  <p
+                    className="text-muted-foreground"
+                    data-oid="75b-1oq"
+                    key="olk-qaQf"
+                  >
+                    {valor.description}
+                  </p>
                 </div>
               ))}
             </div>
