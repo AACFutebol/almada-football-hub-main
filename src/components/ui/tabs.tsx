@@ -16,7 +16,7 @@ const TabsList = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="_3c7egu"
+    data-oid="cylogu1"
   />
 ));
 TabsList.displayName = TabsPrimitive.List.displayName;
@@ -32,7 +32,7 @@ const TabsTrigger = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="b9fda-b"
+    data-oid="zh.3hqh"
   />
 ));
 TabsTrigger.displayName = TabsPrimitive.Trigger.displayName;
@@ -48,7 +48,7 @@ const TabsContent = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="mrnpoh8"
+    data-oid="ygt.h3j"
   />
 ));
 TabsContent.displayName = TabsPrimitive.Content.displayName;

@@ -53,15 +53,15 @@ function Calendar({
       }}
       components={{
         IconLeft: ({ ..._props }) => (
-          <ChevronLeft className="h-4 w-4" data-oid="35bfa5:" />
+          <ChevronLeft className="h-4 w-4" data-oid="91mjolk" />
         ),
 
         IconRight: ({ ..._props }) => (
-          <ChevronRight className="h-4 w-4" data-oid="s:uzfu5" />
+          <ChevronRight className="h-4 w-4" data-oid="gd6t:s0" />
         ),
       }}
       {...props}
-      data-oid="kw9uyhw"
+      data-oid="xo.rpg1"
     />
   );
 }

@@ -251,32 +251,26 @@ const Estrutura = () => {
                 Objectivos Estratégicos
               </h2>
             </div>
-            <div className="grid sm:grid-cols-2 gap-6" data-oid="q6lq64m">
-              <div
-                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
-                data-oid="v:m5je9"
-              >
-                <span
-                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                  data-oid="h90bh:5"
-                >
-                  1
-                </span>
-                <p className="text-muted-foreground" data-oid="c59gqqr">
-                  Formação Desportiva
-                  <br data-oid="c.q0y8i" />
-                  a) Garantir treinos de qualidade, adaptados à idade e ao nível
-                  competitivo;
-                  <br data-oid="h8oqk1-" />
-                  b) Promover a evolução técnica e tática dos atletas;
-                  <br data-oid="m24v54-" />
-                  c) Formar jogadores preparados para integrar equipas seniores.
-                </p>
-              </div>
+            <div className="flex items-start gap-3 bg-card p-4 rounded-lg border" data-oid="vmsje-1">  {/* keep or update oid */}
+  <span className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0" data-oid="h90bh-5-1">
+    1
+  </span>
+  <div className="flex-1">
+    <p className="font-medium text-foreground mb-2">
+      Formação Desportiva
+    </p>
+    <ul className="space-y-1.5 text-muted-foreground text-sm">
+      <li>a) Garantir treinos de qualidade, adaptados à idade e ao nível competitivo;</li>
+      <li>b) Promover a evolução técnica e tática dos atletas;</li>
+      <li>c) Formar jogadores preparados para integrar equipas seniores.</li>
+    </ul>
+  </div>
+</div>
 
               <div
                 className="flex items-start gap-3 bg-card p-4 rounded-lg border"
                 data-oid="v:m5je9-2"
+                key="olk-gMed"
               >
                 <span
                   className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
@@ -285,7 +279,7 @@ const Estrutura = () => {
                   2
                 </span>
                 <p className="text-muted-foreground" data-oid="c59gqqr-2">
-                  2. Formação Humana e Social
+                  Formação Humana e Social
                   <br data-oid="e4oxu3t" />
                   a) Desenvolver o sentido de responsabilidade e autonomia;
                   <br data-oid="-4508:6" />
@@ -298,62 +292,76 @@ const Estrutura = () => {
 
               <div
                 className="flex items-start gap-3 bg-card p-4 rounded-lg border"
-                data-oid="v:m5je9-3"
+                data-oid="vmsje-3"
+                key="olk--5E1"
               >
                 <span
                   className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                  data-oid="h90bh:5-3"
+                  data-oid="h90bh-5-3"
                 >
                   3
                 </span>
-                <p className="text-muted-foreground" data-oid="c59gqqr-3">
-                  Fortalecer a ligação com a comunidade local
-                </p>
+                <div className="flex-1" data-oid="0m5mqra">
+                  <p
+                    className="font-medium text-foreground mb-2"
+                    data-oid="ydbk1j3"
+                  >
+                    Formação Académica
+                  </p>
+                  <ul
+                    className="space-y-1.5 text-muted-foreground text-sm"
+                    data-oid="r3trnqi"
+                  >
+                    <li data-oid="9a5maee">
+                      a) Valorizar o sucesso escolar como parte integrante da
+                      formação;
+                    </li>
+                    <li data-oid="lmbdfnk">
+                      b) Articular o calendário desportivo com o percurso
+                      académico;
+                    </li>
+                    <li data-oid="gufqrf1">
+                      c) Promover hábitos de estudo e acompanhamento pedagógico.
+                    </li>
+                  </ul>
+                </div>
               </div>
 
               <div
                 className="flex items-start gap-3 bg-card p-4 rounded-lg border"
-                data-oid="v:m5je9-4"
+                data-oid="vmsje-4"
+                key="olk-wcAt"
               >
                 <span
                   className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                  data-oid="h90bh:5-4"
+                  data-oid="h90bh-5-4"
                 >
                   4
                 </span>
-                <p className="text-muted-foreground" data-oid="c59gqqr-4">
-                  Desenvolver parcerias estratégicas sustentáveis
-                </p>
-              </div>
-
-              <div
-                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
-                data-oid="v:m5je9-5"
-              >
-                <span
-                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                  data-oid="h90bh:5-5"
-                >
-                  5
-                </span>
-                <p className="text-muted-foreground" data-oid="c59gqqr-5">
-                  Melhorar continuamente as infraestruturas
-                </p>
-              </div>
-
-              <div
-                className="flex items-start gap-3 bg-card p-4 rounded-lg border"
-                data-oid="v:m5je9-6"
-              >
-                <span
-                  className="bg-primary text-primary-foreground w-6 h-6 rounded-full flex items-center justify-center text-sm font-bold shrink-0"
-                  data-oid="h90bh:5-6"
-                >
-                  6
-                </span>
-                <p className="text-muted-foreground" data-oid="c59gqqr-6">
-                  Fomentar uma cultura de excelência desportiva
-                </p>
+                <div className="flex-1" data-oid="_mjv1yy">
+                  <p
+                    className="font-medium text-foreground mb-2"
+                    data-oid="3uoj38b"
+                  >
+                    Formação Institucional
+                  </p>
+                  <ul
+                    className="space-y-1.5 text-muted-foreground text-sm"
+                    data-oid="cap4m2:"
+                  >
+                    <li data-oid="apcztgj">
+                      a) Reforçar a identidade e o prestígio do clube;
+                    </li>
+                    <li data-oid="aaj5aq2">
+                      b) Assegurar uma estrutura de formação profissional e
+                      eficiente;
+                    </li>
+                    <li data-oid="g:fdo04">
+                      c) Promover a melhoria contínua dos processos e práticas
+                      internas.
+                    </li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>

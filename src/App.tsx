@@ -17,71 +17,71 @@ import NotFound from "./pages/NotFound";
 const queryClient = new QueryClient();
 
 const App = () => (
-  <QueryClientProvider client={queryClient} data-oid=":znb6ws">
-    <TooltipProvider data-oid="8ufz0os">
-      <Toaster data-oid="63bdni3" />
-      <Sonner data-oid="4m9z:hq" />
-      <BrowserRouter data-oid="1m5tihc">
-        <Routes data-oid="ek3033h">
+  <QueryClientProvider client={queryClient} data-oid="g-flnc1">
+    <TooltipProvider data-oid="a0g-nc-">
+      <Toaster data-oid="qrpi--_" />
+      <Sonner data-oid="ou:_gmw" />
+      <BrowserRouter data-oid="ea14fy:">
+        <Routes data-oid="mp8-7bd">
           <Route
             path="/"
-            element={<Index data-oid="pxobbe1" />}
-            data-oid="cvpto:3"
+            element={<Index data-oid=".mj5_s." />}
+            data-oid=":8rhdy8"
           />
 
           <Route
             path="/futebol"
-            element={<Futebol data-oid="0mws3tl" />}
-            data-oid="6s--lrw"
+            element={<Futebol data-oid="3a72fi1" />}
+            data-oid="j7_02dq"
           />
 
           <Route
             path="/futebol/estrutura"
-            element={<Estrutura data-oid="qfyoaln" />}
-            data-oid="2ghk6qz"
+            element={<Estrutura data-oid="c_oop.d" />}
+            data-oid="2le:xt-"
           />
 
           <Route
             path="/futebol/equipa-senior"
-            element={<EquipaSenior data-oid="4mv2yt4" />}
-            data-oid="oivobvg"
+            element={<EquipaSenior data-oid="g38kgpn" />}
+            data-oid="uepytnw"
           />
 
           <Route
             path="/futebol/formacao"
-            element={<Formacao data-oid="ukv1pe1" />}
-            data-oid="m1.gjn0"
+            element={<Formacao data-oid="f2z3ae_" />}
+            data-oid="g0v99_u"
           />
 
           <Route
             path="/futebol/calendario"
-            element={<Calendario data-oid="pwzfuvw" />}
-            data-oid=":zh-6e3"
+            element={<Calendario data-oid="0t.b.-." />}
+            data-oid="45.4dzk"
           />
 
           <Route
             path="/futebol/noticias"
-            element={<Noticias data-oid="uzryhov" />}
-            data-oid="b1k1a3f"
+            element={<Noticias data-oid="nsw9mwd" />}
+            data-oid="rvz-.9c"
           />
 
           <Route
             path="/futebol/medicina-desportiva"
-            element={<MedicinaDesportiva data-oid="dydhn-b" />}
-            data-oid="l3mjr-9"
+            element={<MedicinaDesportiva data-oid=".80bnu:" />}
+            data-oid="0h4z:zk"
           />
 
           <Route
             path="/futebol/patrocinadores"
-            element={<Patrocinadores data-oid="bp6:bo9" />}
-            data-oid="sjcy-yl"
+            element={<Patrocinadores data-oid="2cjwcv_" />}
+            data-oid="iyc-x4r"
           />
 
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route
             path="*"
-            element={<NotFound data-oid="jk8svz4" />}
-            data-oid="7do9rvn"
+            element={<NotFound data-oid="dpn08n2" />}
+            data-oid="7obot0e"
           />
         </Routes>
       </BrowserRouter>

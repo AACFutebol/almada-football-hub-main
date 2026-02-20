@@ -11,16 +11,16 @@ const ScrollArea = React.forwardRef<
     ref={ref}
     className={cn("relative overflow-hidden", className)}
     {...props}
-    data-oid="9:byc3v"
+    data-oid="0t:5i84"
   >
     <ScrollAreaPrimitive.Viewport
       className="h-full w-full rounded-[inherit]"
-      data-oid="heiq_g_"
+      data-oid="112kmuj"
     >
       {children}
     </ScrollAreaPrimitive.Viewport>
-    <ScrollBar data-oid="tn7z259" />
-    <ScrollAreaPrimitive.Corner data-oid=".d6:1_:" />
+    <ScrollBar data-oid="dhw5r49" />
+    <ScrollAreaPrimitive.Corner data-oid="c34-b62" />
   </ScrollAreaPrimitive.Root>
 ));
 ScrollArea.displayName = ScrollAreaPrimitive.Root.displayName;
@@ -41,11 +41,11 @@ const ScrollBar = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="u.4c8:l"
+    data-oid="vdh.wfb"
   >
     <ScrollAreaPrimitive.ScrollAreaThumb
       className="relative flex-1 rounded-full bg-border"
-      data-oid="6gf_87w"
+      data-oid="7:.66da"
     />
   </ScrollAreaPrimitive.ScrollAreaScrollbar>
 ));

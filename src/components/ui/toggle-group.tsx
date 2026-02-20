@@ -21,9 +21,9 @@ const ToggleGroup = React.forwardRef<
     ref={ref}
     className={cn("flex items-center justify-center gap-1", className)}
     {...props}
-    data-oid="-g-:i8r"
+    data-oid="wavg5sw"
   >
-    <ToggleGroupContext.Provider value={{ variant, size }} data-oid=".ktelpr">
+    <ToggleGroupContext.Provider value={{ variant, size }} data-oid="gc5okca">
       {children}
     </ToggleGroupContext.Provider>
   </ToggleGroupPrimitive.Root>
@@ -49,7 +49,7 @@ const ToggleGroupItem = React.forwardRef<
         className,
       )}
       {...props}
-      data-oid="i7jxbvf"
+      data-oid="772i6s-"
     >
       {children}
     </ToggleGroupPrimitive.Item>

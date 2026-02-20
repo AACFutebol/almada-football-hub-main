@@ -131,7 +131,7 @@ const Carousel = React.forwardRef<
           canScrollPrev,
           canScrollNext,
         }}
-        data-oid="gx4vca_"
+        data-oid=".hfnb81"
       >
         <div
           ref={ref}
@@ -140,7 +140,7 @@ const Carousel = React.forwardRef<
           role="region"
           aria-roledescription="carousel"
           {...props}
-          data-oid="u4q-v3e"
+          data-oid="uw1ygle"
         >
           {children}
         </div>
@@ -157,7 +157,7 @@ const CarouselContent = React.forwardRef<
   const { carouselRef, orientation } = useCarousel();
 
   return (
-    <div ref={carouselRef} className="overflow-hidden" data-oid="4mwf-70">
+    <div ref={carouselRef} className="overflow-hidden" data-oid="_0ghy6q">
       <div
         ref={ref}
         className={cn(
@@ -166,7 +166,7 @@ const CarouselContent = React.forwardRef<
           className,
         )}
         {...props}
-        data-oid="ds98o1u"
+        data-oid="9scqadi"
       />
     </div>
   );
@@ -190,7 +190,7 @@ const CarouselItem = React.forwardRef<
         className,
       )}
       {...props}
-      data-oid="kvrg2p-"
+      data-oid=".czuv-o"
     />
   );
 });
@@ -217,10 +217,10 @@ const CarouselPrevious = React.forwardRef<
       disabled={!canScrollPrev}
       onClick={scrollPrev}
       {...props}
-      data-oid="n:j3b83"
+      data-oid="rh__v_t"
     >
-      <ArrowLeft className="h-4 w-4" data-oid="-ift8rv" />
-      <span className="sr-only" data-oid="d5bclvh">
+      <ArrowLeft className="h-4 w-4" data-oid="dy_u-c." />
+      <span className="sr-only" data-oid="c09x09o">
         Previous slide
       </span>
     </Button>
@@ -249,10 +249,10 @@ const CarouselNext = React.forwardRef<
       disabled={!canScrollNext}
       onClick={scrollNext}
       {...props}
-      data-oid="7goq1h."
+      data-oid="39.8q.:"
     >
-      <ArrowRight className="h-4 w-4" data-oid="fv9qwtf" />
-      <span className="sr-only" data-oid="8c.usnv">
+      <ArrowRight className="h-4 w-4" data-oid="p-5z368" />
+      <span className="sr-only" data-oid=".0o0spg">
         Next slide
       </span>
     </Button>

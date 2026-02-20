@@ -13,7 +13,7 @@ const RadioGroup = React.forwardRef<
       className={cn("grid gap-2", className)}
       {...props}
       ref={ref}
-      data-oid="733vfoe"
+      data-oid="z0.s8hw"
     />
   );
 });
@@ -31,15 +31,15 @@ const RadioGroupItem = React.forwardRef<
         className,
       )}
       {...props}
-      data-oid=":9j-4_s"
+      data-oid="sm9csx4"
     >
       <RadioGroupPrimitive.Indicator
         className="flex items-center justify-center"
-        data-oid=".cy98-0"
+        data-oid="i-gmsox"
       >
         <Circle
           className="h-2.5 w-2.5 fill-current text-current"
-          data-oid="6cbm4j:"
+          data-oid="0_3_uz_"
         />
       </RadioGroupPrimitive.Indicator>
     </RadioGroupPrimitive.Item>

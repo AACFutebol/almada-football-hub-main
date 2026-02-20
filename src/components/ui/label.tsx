@@ -17,7 +17,7 @@ const Label = React.forwardRef<
     ref={ref}
     className={cn(labelVariants(), className)}
     {...props}
-    data-oid="lj6mu8v"
+    data-oid="0eaf1ty"
   />
 ));
 Label.displayName = LabelPrimitive.Root.displayName;
