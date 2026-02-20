@@ -45,91 +45,57 @@ const escaloes = [
 
 const Formacao = () => {
   return (
-    <Layout data-oid="fpkd-6s">
+    <Layout>
       <PageHero
         title="Formação"
         subtitle="Academia de Futebol"
         image={formacao}
-        data-oid="tw_ud7z"
       />
 
-      <section className="py-12 md:py-16" data-oid="05j2s24">
-        <div className="container" data-oid="-s.-n9t">
+      <section className="py-12 md:py-16">
+        <div className="container">
           <Link
             to="/futebol"
             className="inline-flex items-center gap-2 text-primary hover:text-secondary transition-colors mb-8"
-            data-oid="0a4kt0y"
           >
-            <ChevronLeft size={20} data-oid="r1prjn-" />
+            <ChevronLeft size={20} />
             Voltar ao Futebol
           </Link>
 
-          <div
-            className="max-w-3xl mx-auto text-center mb-12"
-            data-oid="igb:4-h"
-          >
-            <div
-              className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4"
-              data-oid="g9gabzp"
-            >
-              <GraduationCap
-                className="w-8 h-8 text-primary"
-                data-oid="0j4vlgt"
-              />
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
+              <GraduationCap className="w-8 h-8 text-primary" />
             </div>
-            <h2 className="section-title mb-4" data-oid="pg:5asb">
-              Os Nossos Escalões
-            </h2>
-            <p className="text-muted-foreground" data-oid="4uwdu:4">
+            <h2 className="section-title mb-4">Os Nossos Escalões</h2>
+            <p className="text-muted-foreground">
               A formação é uma das prioridades do Almada Atlético Clube.
               Desenvolvemos jovens atletas desde os petizes até aos juniores.
             </p>
           </div>
 
-          <div
-            className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
-            data-oid="lpfa:p9"
-          >
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {escaloes.map((escalao) => (
               <div
                 key={escalao.name}
                 className="bg-card rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow border-l-4 border-secondary"
-                data-oid="aqol861"
               >
-                <h3
-                  className="text-xl font-bold text-primary mb-2"
-                  data-oid="4mjpsrm"
-                >
+                <h3 className="text-xl font-bold text-primary mb-2">
                   {escalao.name}
                 </h3>
-                <p
-                  className="text-sm text-secondary font-semibold mb-4"
-                  data-oid="f05_2qw"
-                >
+                <p className="text-sm text-secondary font-semibold mb-4">
                   Nascidos em {escalao.ageRange}
                 </p>
 
-                <div
-                  className="space-y-2 text-sm text-muted-foreground"
-                  data-oid="squfhtm"
-                >
-                  <div className="flex items-center gap-2" data-oid="v12.t-e">
-                    <Calendar
-                      size={16}
-                      className="text-primary"
-                      data-oid="2bq-wgw"
-                    />
+                <div className="space-y-2 text-sm text-muted-foreground">
+                  <div className="flex items-center gap-2">
+                    <Calendar size={16} className="text-primary" />
 
-                    <span data-oid="5v36jx.">{escalao.trainingDays}</span>
+                    <span>{escalao.trainingDays}</span>
                   </div>
-                  <div className="flex items-center gap-2" data-oid="j4e64p4">
-                    <Users
-                      size={16}
-                      className="text-primary"
-                      data-oid="uf8c7kw"
-                    />
+                  <div className="flex items-center gap-2">
+                    <Users size={16} className="text-primary" />
 
-                    <span data-oid="ifqx-tj">{escalao.trainingTime}</span>
+                    <span>{escalao.trainingTime}</span>
                   </div>
                 </div>
               </div>
@@ -137,27 +103,17 @@ const Formacao = () => {
           </div>
 
           {/* CTA */}
-          <div
-            className="mt-16 bg-primary rounded-lg p-8 text-center"
-            data-oid="39ggl5x"
-          >
-            <h2
-              className="text-2xl md:text-3xl font-bold text-primary-foreground mb-4"
-              data-oid="wq1lsby"
-            >
+          <div className="mt-16 bg-primary rounded-lg p-8 text-center">
+            <h2 className="text-2xl md:text-3xl font-bold text-primary-foreground mb-4">
               Inscreve o teu filho(a)!
             </h2>
-            <p
-              className="text-primary-foreground/80 mb-6 max-w-xl mx-auto"
-              data-oid="u0g-4fo"
-            >
+            <p className="text-primary-foreground/80 mb-6 max-w-xl mx-auto">
               As inscrições estão abertas para todos os escalões. Contacta-nos
               para mais informações.
             </p>
             <a
               href="mailto:futebol.almadaatleticoclube@gmail.com"
               className="inline-block bg-secondary text-secondary-foreground px-8 py-3 rounded-md font-semibold hover:bg-secondary/90 transition-colors"
-              data-oid="5cbtcbf"
             >
               Contactar
             </a>

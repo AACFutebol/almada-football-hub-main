@@ -23,7 +23,7 @@ const DialogOverlay = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="n025npy"
+    data-oid="c4khf11"
   />
 ));
 DialogOverlay.displayName = DialogPrimitive.Overlay.displayName;
@@ -32,8 +32,8 @@ const DialogContent = React.forwardRef<
   React.ElementRef<typeof DialogPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>
 >(({ className, children, ...props }, ref) => (
-  <DialogPortal data-oid="0ne:jk9">
-    <DialogOverlay data-oid="5eikf3j" />
+  <DialogPortal data-oid="6kzwrtu">
+    <DialogOverlay data-oid="p4txa0-" />
     <DialogPrimitive.Content
       ref={ref}
       className={cn(
@@ -41,15 +41,15 @@ const DialogContent = React.forwardRef<
         className,
       )}
       {...props}
-      data-oid="ykse7n_"
+      data-oid="k4bv1.9"
     >
       {children}
       <DialogPrimitive.Close
         className="absolute right-4 top-4 rounded-sm opacity-70 ring-offset-background transition-opacity data-[state=open]:bg-accent data-[state=open]:text-muted-foreground hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none"
-        data-oid="tt5i4xs"
+        data-oid="tr-_j89"
       >
-        <X className="h-4 w-4" data-oid="omagj6e" />
-        <span className="sr-only" data-oid="gjr2txu">
+        <X className="h-4 w-4" data-oid="h6z3lm1" />
+        <span className="sr-only" data-oid="gmh1vdt">
           Close
         </span>
       </DialogPrimitive.Close>
@@ -68,7 +68,7 @@ const DialogHeader = ({
       className,
     )}
     {...props}
-    data-oid="vxq_a4d"
+    data-oid="jao76ag"
   />
 );
 
@@ -84,7 +84,7 @@ const DialogFooter = ({
       className,
     )}
     {...props}
-    data-oid="79rq1.0"
+    data-oid="uliaqtm"
   />
 );
 
@@ -101,7 +101,7 @@ const DialogTitle = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="ut-6844"
+    data-oid="3w9btdv"
   />
 ));
 DialogTitle.displayName = DialogPrimitive.Title.displayName;
@@ -114,7 +114,7 @@ const DialogDescription = React.forwardRef<
     ref={ref}
     className={cn("text-sm text-muted-foreground", className)}
     {...props}
-    data-oid="s-f9fed"
+    data-oid="5vhf6v1"
   />
 ));
 DialogDescription.displayName = DialogPrimitive.Description.displayName;

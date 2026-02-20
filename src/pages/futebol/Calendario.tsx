@@ -33,102 +33,72 @@ const proximosJogos = [
 
 const Calendario = () => {
   return (
-    <Layout data-oid="f7-y8c2">
+    <Layout>
       <PageHero
         title="Calendário"
         subtitle="Próximos Jogos"
         image={heroFutebol}
-        data-oid="ha0z6uj"
       />
 
-      <section className="py-12 md:py-16" data-oid="4qgwigo">
-        <div className="container" data-oid="9ktnm6m">
+      <section className="py-12 md:py-16">
+        <div className="container">
           <Link
             to="/futebol"
             className="inline-flex items-center gap-2 text-primary hover:text-secondary transition-colors mb-8"
-            data-oid="-hf3fny"
           >
-            <ChevronLeft size={20} data-oid="l_3xnl9" />
+            <ChevronLeft size={20} />
             Voltar ao Futebol
           </Link>
 
-          <div
-            className="max-w-3xl mx-auto text-center mb-12"
-            data-oid="jrzucu1"
-          >
-            <div
-              className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4"
-              data-oid="lnntyda"
-            >
-              <Calendar className="w-8 h-8 text-primary" data-oid="hzwwosg" />
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4">
+              <Calendar className="w-8 h-8 text-primary" />
             </div>
-            <h2 className="section-title mb-4" data-oid="9tdy98d">
-              Próximos Jogos
-            </h2>
-            <p className="text-muted-foreground" data-oid="g73yqgy">
+            <h2 className="section-title mb-4">Próximos Jogos</h2>
+            <p className="text-muted-foreground">
               Acompanha os próximos encontros da equipa sénior de futebol.
             </p>
           </div>
 
-          <div className="max-w-3xl mx-auto space-y-4" data-oid="56hseh9">
+          <div className="max-w-3xl mx-auto space-y-4">
             {proximosJogos.map((jogo, index) => (
               <div
                 key={index}
                 className="bg-card rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow"
-                data-oid="zmb.i78"
               >
-                <div
-                  className="flex flex-col md:flex-row md:items-center gap-4"
-                  data-oid="ajujyuv"
-                >
+                <div className="flex flex-col md:flex-row md:items-center gap-4">
                   {/* Date */}
-                  <div
-                    className="flex-shrink-0 text-center bg-primary text-primary-foreground rounded-lg p-3 w-20"
-                    data-oid="ec2v4is"
-                  >
-                    <div className="text-2xl font-bold" data-oid="f18wer6">
+                  <div className="flex-shrink-0 text-center bg-primary text-primary-foreground rounded-lg p-3 w-20">
+                    <div className="text-2xl font-bold">
                       {jogo.date.split(" ")[0]}
                     </div>
-                    <div className="text-sm uppercase" data-oid="yhxbl6m">
+                    <div className="text-sm uppercase">
                       {jogo.date.split(" ")[1]}
                     </div>
                   </div>
 
                   {/* Match info */}
-                  <div className="flex-1" data-oid="e4gz3m4">
-                    <p
-                      className="text-xs text-secondary font-semibold uppercase tracking-wider mb-2"
-                      data-oid="kvi5rpy"
-                    >
+                  <div className="flex-1">
+                    <p className="text-xs text-secondary font-semibold uppercase tracking-wider mb-2">
                       {jogo.competition}
                     </p>
-                    <div
-                      className="flex items-center justify-center md:justify-start gap-4 text-lg font-semibold"
-                      data-oid="b901_4c"
-                    >
+                    <div className="flex items-center justify-center md:justify-start gap-4 text-lg font-semibold">
                       <span
                         className={
                           jogo.home === "Almada AC"
                             ? "text-primary"
                             : "text-foreground"
                         }
-                        data-oid="14ukfow"
                       >
                         {jogo.home}
                       </span>
-                      <span
-                        className="text-muted-foreground text-sm"
-                        data-oid="nefa2e6"
-                      >
-                        vs
-                      </span>
+                      <span className="text-muted-foreground text-sm">vs</span>
                       <span
                         className={
                           jogo.away === "Almada AC"
                             ? "text-primary"
                             : "text-foreground"
                         }
-                        data-oid="r_6ux3s"
                       >
                         {jogo.away}
                       </span>
@@ -136,23 +106,14 @@ const Calendario = () => {
                   </div>
 
                   {/* Time & Location */}
-                  <div
-                    className="flex-shrink-0 text-right text-sm text-muted-foreground"
-                    data-oid="jlgo57t"
-                  >
-                    <div
-                      className="flex items-center justify-end gap-2 mb-1"
-                      data-oid="r6g3m84"
-                    >
-                      <Clock size={14} data-oid="nukq-hu" />
-                      <span data-oid="unh157d">{jogo.time}</span>
+                  <div className="flex-shrink-0 text-right text-sm text-muted-foreground">
+                    <div className="flex items-center justify-end gap-2 mb-1">
+                      <Clock size={14} />
+                      <span>{jogo.time}</span>
                     </div>
-                    <div
-                      className="flex items-center justify-end gap-2"
-                      data-oid="tnucyb4"
-                    >
-                      <MapPin size={14} data-oid="gdaextj" />
-                      <span data-oid="5w5y1_o">{jogo.location}</span>
+                    <div className="flex items-center justify-end gap-2">
+                      <MapPin size={14} />
+                      <span>{jogo.location}</span>
                     </div>
                   </div>
                 </div>
@@ -161,10 +122,7 @@ const Calendario = () => {
           </div>
 
           {/* Empty state note */}
-          <p
-            className="text-center text-muted-foreground mt-8 text-sm"
-            data-oid="ktcjf:d"
-          >
+          <p className="text-center text-muted-foreground mt-8 text-sm">
             O calendário é atualizado semanalmente. Segue-nos nas redes sociais
             para mais informações.
           </p>

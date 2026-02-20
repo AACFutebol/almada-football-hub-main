@@ -15,13 +15,13 @@ const Checkbox = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="37u2zd4"
+    data-oid="bmz4bew"
   >
     <CheckboxPrimitive.Indicator
       className={cn("flex items-center justify-center text-current")}
-      data-oid="lkqw5.3"
+      data-oid="n0deq0s"
     >
-      <Check className="h-4 w-4" data-oid=".4gkiyy" />
+      <Check className="h-4 w-4" data-oid="u:or7xh" />
     </CheckboxPrimitive.Indicator>
   </CheckboxPrimitive.Root>
 ));

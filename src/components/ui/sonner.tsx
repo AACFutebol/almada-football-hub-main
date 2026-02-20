@@ -22,7 +22,6 @@ const Toaster = ({ ...props }: ToasterProps) => {
         },
       }}
       {...props}
-      data-oid="j4.ds4e"
     />
   );
 };

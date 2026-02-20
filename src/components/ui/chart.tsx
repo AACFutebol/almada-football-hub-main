@@ -45,7 +45,7 @@ const ChartContainer = React.forwardRef<
   const chartId = `chart-${id || uniqueId.replace(/:/g, "")}`;
 
   return (
-    <ChartContext.Provider value={{ config }} data-oid="gfje-y2">
+    <ChartContext.Provider value={{ config }} data-oid="7zpkrf6">
       <div
         data-chart={chartId}
         ref={ref}
@@ -54,10 +54,10 @@ const ChartContainer = React.forwardRef<
           className,
         )}
         {...props}
-        data-oid="2478qc2"
+        data-oid="uvna3f6"
       >
-        <ChartStyle id={chartId} config={config} data-oid="8g_plju" />
-        <RechartsPrimitive.ResponsiveContainer data-oid="wgh8r1s">
+        <ChartStyle id={chartId} config={config} data-oid="jhyb70u" />
+        <RechartsPrimitive.ResponsiveContainer data-oid="dgp6.1k">
           {children}
         </RechartsPrimitive.ResponsiveContainer>
       </div>
@@ -95,7 +95,7 @@ ${colorConfig
           )
           .join("\n"),
       }}
-      data-oid="ibuq4:s"
+      data-oid="ngj8u-d"
     />
   );
 };
@@ -148,7 +148,7 @@ const ChartTooltipContent = React.forwardRef<
 
       if (labelFormatter) {
         return (
-          <div className={cn("font-medium", labelClassName)} data-oid="1hl9e6b">
+          <div className={cn("font-medium", labelClassName)} data-oid=".min:94">
             {labelFormatter(value, payload)}
           </div>
         );
@@ -159,7 +159,7 @@ const ChartTooltipContent = React.forwardRef<
       }
 
       return (
-        <div className={cn("font-medium", labelClassName)} data-oid="2.4l3y-">
+        <div className={cn("font-medium", labelClassName)} data-oid="lb4rpev">
           {value}
         </div>
       );
@@ -186,10 +186,10 @@ const ChartTooltipContent = React.forwardRef<
           "grid min-w-[8rem] items-start gap-1.5 rounded-lg border border-border/50 bg-background px-2.5 py-1.5 text-xs shadow-xl",
           className,
         )}
-        data-oid="qyxxd.p"
+        data-oid="h.nycxb"
       >
         {!nestLabel ? tooltipLabel : null}
-        <div className="grid gap-1.5" data-oid="gw1i.s0">
+        <div className="grid gap-1.5" data-oid="t:qhzq-">
           {payload.map((item, index) => {
             const key = `${nameKey || item.name || item.dataKey || "value"}`;
             const itemConfig = getPayloadConfigFromPayload(config, item, key);
@@ -202,14 +202,14 @@ const ChartTooltipContent = React.forwardRef<
                   "flex w-full flex-wrap items-stretch gap-2 [&>svg]:h-2.5 [&>svg]:w-2.5 [&>svg]:text-muted-foreground",
                   indicator === "dot" && "items-center",
                 )}
-                data-oid="jnfeepc"
+                data-oid="9-zv4b1"
               >
                 {formatter && item?.value !== undefined && item.name ? (
                   formatter(item.value, item.name, item, index, item.payload)
                 ) : (
                   <>
                     {itemConfig?.icon ? (
-                      <itemConfig.icon data-oid="vij-2z2" />
+                      <itemConfig.icon data-oid="6uv0w_9" />
                     ) : (
                       !hideIndicator && (
                         <div
@@ -229,7 +229,7 @@ const ChartTooltipContent = React.forwardRef<
                               "--color-border": indicatorColor,
                             } as React.CSSProperties
                           }
-                          data-oid="hi7w:wk"
+                          data-oid="zg4mkbu"
                         />
                       )
                     )}
@@ -238,13 +238,13 @@ const ChartTooltipContent = React.forwardRef<
                         "flex flex-1 justify-between leading-none",
                         nestLabel ? "items-end" : "items-center",
                       )}
-                      data-oid="_nc7-dv"
+                      data-oid=":.7q5kd"
                     >
-                      <div className="grid gap-1.5" data-oid="0bouh.3">
+                      <div className="grid gap-1.5" data-oid="-iy8w07">
                         {nestLabel ? tooltipLabel : null}
                         <span
                           className="text-muted-foreground"
-                          data-oid="w-wmg_:"
+                          data-oid="14xgg9j"
                         >
                           {itemConfig?.label || item.name}
                         </span>
@@ -252,7 +252,7 @@ const ChartTooltipContent = React.forwardRef<
                       {item.value && (
                         <span
                           className="font-mono font-medium tabular-nums text-foreground"
-                          data-oid="xfxfsbe"
+                          data-oid="-0v6bb_"
                         >
                           {item.value.toLocaleString()}
                         </span>
@@ -298,7 +298,7 @@ const ChartLegendContent = React.forwardRef<
           verticalAlign === "top" ? "pb-3" : "pt-3",
           className,
         )}
-        data-oid="e12w16v"
+        data-oid="euwza6-"
       >
         {payload.map((item) => {
           const key = `${nameKey || item.dataKey || "value"}`;
@@ -310,17 +310,17 @@ const ChartLegendContent = React.forwardRef<
               className={cn(
                 "flex items-center gap-1.5 [&>svg]:h-3 [&>svg]:w-3 [&>svg]:text-muted-foreground",
               )}
-              data-oid="jse-cml"
+              data-oid="a_gdb5."
             >
               {itemConfig?.icon && !hideIcon ? (
-                <itemConfig.icon data-oid="r9b8s2u" />
+                <itemConfig.icon data-oid="oa3t39t" />
               ) : (
                 <div
                   className="h-2 w-2 shrink-0 rounded-[2px]"
                   style={{
                     backgroundColor: item.color,
                   }}
-                  data-oid="m4ev::."
+                  data-oid="6g816if"
                 />
               )}
               {itemConfig?.label}

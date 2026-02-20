@@ -20,7 +20,6 @@ const HoverCardContent = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="ee2dk_8"
   />
 ));
 HoverCardContent.displayName = HoverCardPrimitive.Content.displayName;

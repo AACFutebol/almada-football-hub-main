@@ -21,31 +21,31 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
   return (
-    <header className="bg-primary" data-oid="4yyimd2">
+    <header className="bg-primary" data-oid="rws35yi">
       {/* Top section with logo */}
-      <div className="container py-4" data-oid="k79_o0v">
+      <div className="container py-4" data-oid=".3w1nln">
         <div
           className="flex items-center justify-center gap-4"
-          data-oid="wb3qq-q"
+          data-oid="te:i3s8"
         >
-          <Link to="/" className="flex items-center gap-4" data-oid="0i2blyo">
+          <Link to="/" className="flex items-center gap-4" data-oid="mqaxp8s">
             <img
               alt="Almada Atlético Clube"
               className="h-16 w-auto"
               src="/lovable-uploads/669064bb-4008-4622-a291-2a4e14b140d0.png"
-              data-oid="zet8m7e"
+              data-oid="u24-9vj"
             />
 
-            <div className="text-center" data-oid="3:ey7k8">
+            <div className="text-center" data-oid="q5y9ii-">
               <h1
                 className="text-2xl md:text-4xl font-bold text-primary-foreground"
-                data-oid="at8corx"
+                data-oid="5numxzv"
               >
                 Almada Atlético Clube
               </h1>
               <p
                 className="text-secondary font-semibold tracking-wider text-sm md:text-base"
-                data-oid="upnf5o_"
+                data-oid="s2d6cpc"
               >
                 #ALMADAÉFORÇA
               </p>
@@ -57,23 +57,23 @@ export function Header() {
       {/* Navigation bar */}
       <nav
         className="bg-primary border-t border-primary-foreground/20"
-        data-oid="2fx:e8."
+        data-oid="yv.mpf5"
       >
-        <div className="container" data-oid="il29:lf">
+        <div className="container" data-oid="d8nz9xu">
           {/* Desktop nav */}
           <ul
             className="hidden md:flex items-center justify-center gap-8 py-3"
-            data-oid="h4r8dpm"
+            data-oid="z0wrrmy"
           >
             {navItems.map((item) => (
-              <li key={item.path} data-oid="6-4ht5b">
+              <li key={item.path} data-oid="1igq.3o">
                 <Link
                   to={item.path}
                   className={cn(
                     "nav-link text-lg",
                     location.pathname === item.path && "nav-link-active",
                   )}
-                  data-oid="0gsibwp"
+                  data-oid="-tik2ig"
                 >
                   {item.label}
                 </Link>
@@ -84,17 +84,17 @@ export function Header() {
           {/* Mobile menu button */}
           <div
             className="md:hidden flex justify-center py-3"
-            data-oid="s73_bfa"
+            data-oid="62zl3z1"
           >
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="text-primary-foreground p-2"
-              data-oid="pb.2i_z"
+              data-oid="s_c4sa3"
             >
               {mobileMenuOpen ? (
-                <X size={24} data-oid="4.9n97e" />
+                <X size={24} data-oid="lar_1h4" />
               ) : (
-                <Menu size={24} data-oid="xsr2o3j" />
+                <Menu size={24} data-oid="da65cli" />
               )}
             </button>
           </div>
@@ -103,10 +103,10 @@ export function Header() {
           {mobileMenuOpen && (
             <ul
               className="md:hidden flex flex-col items-center gap-4 pb-4"
-              data-oid="wp4ue5p"
+              data-oid="lmi5.1w"
             >
               {navItems.map((item) => (
-                <li key={item.path} data-oid="j3:dkv3">
+                <li key={item.path} data-oid="uar7uox">
                   <Link
                     to={item.path}
                     className={cn(
@@ -114,7 +114,7 @@ export function Header() {
                       location.pathname === item.path && "nav-link-active",
                     )}
                     onClick={() => setMobileMenuOpen(false)}
-                    data-oid="-tzvog_"
+                    data-oid="8yw6orw"
                   >
                     {item.label}
                   </Link>

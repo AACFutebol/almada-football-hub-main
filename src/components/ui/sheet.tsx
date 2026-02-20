@@ -24,7 +24,7 @@ const SheetOverlay = React.forwardRef<
     )}
     {...props}
     ref={ref}
-    data-oid="kfuixch"
+    data-oid="1:s.to6"
   />
 ));
 SheetOverlay.displayName = SheetPrimitive.Overlay.displayName;
@@ -56,21 +56,21 @@ const SheetContent = React.forwardRef<
   React.ElementRef<typeof SheetPrimitive.Content>,
   SheetContentProps
 >(({ side = "right", className, children, ...props }, ref) => (
-  <SheetPortal data-oid="s_f-roh">
-    <SheetOverlay data-oid="qivr5qo" />
+  <SheetPortal data-oid="dd7bk:r">
+    <SheetOverlay data-oid="26ir:0y" />
     <SheetPrimitive.Content
       ref={ref}
       className={cn(sheetVariants({ side }), className)}
       {...props}
-      data-oid="-.vb004"
+      data-oid="uxb58ky"
     >
       {children}
       <SheetPrimitive.Close
         className="absolute right-4 top-4 rounded-sm opacity-70 ring-offset-background transition-opacity data-[state=open]:bg-secondary hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none"
-        data-oid="ctyl274"
+        data-oid="wc3tr.h"
       >
-        <X className="h-4 w-4" data-oid=".mxk9e2" />
-        <span className="sr-only" data-oid="s4:b_qf">
+        <X className="h-4 w-4" data-oid="6zett3p" />
+        <span className="sr-only" data-oid="2lho5d.">
           Close
         </span>
       </SheetPrimitive.Close>
@@ -89,7 +89,7 @@ const SheetHeader = ({
       className,
     )}
     {...props}
-    data-oid="ahne2x."
+    data-oid="1u5f:jn"
   />
 );
 
@@ -105,7 +105,7 @@ const SheetFooter = ({
       className,
     )}
     {...props}
-    data-oid="k.7w01i"
+    data-oid="1rx86j5"
   />
 );
 
@@ -119,7 +119,7 @@ const SheetTitle = React.forwardRef<
     ref={ref}
     className={cn("text-lg font-semibold text-foreground", className)}
     {...props}
-    data-oid="fd77zo0"
+    data-oid="o7a.em:"
   />
 ));
 SheetTitle.displayName = SheetPrimitive.Title.displayName;
@@ -132,7 +132,7 @@ const SheetDescription = React.forwardRef<
     ref={ref}
     className={cn("text-sm text-muted-foreground", className)}
     {...props}
-    data-oid="ccpg5.f"
+    data-oid="aas-3k7"
   />
 ));
 SheetDescription.displayName = SheetPrimitive.Description.displayName;

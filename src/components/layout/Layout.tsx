@@ -7,12 +7,12 @@ interface LayoutProps {
 
 export function Layout({ children }: LayoutProps) {
   return (
-    <div className="min-h-screen flex flex-col" data-oid="zplfjaf">
-      <Header data-oid="cb8yju8" />
-      <main className="flex-1" data-oid="g0dulj6">
+    <div className="min-h-screen flex flex-col" data-oid="t9yevim">
+      <Header data-oid="l1mspke" />
+      <main className="flex-1" data-oid="14ygxhq">
         {children}
       </main>
-      <Footer data-oid="r.jol:5" />
+      <Footer data-oid="9ulo3r5" />
     </div>
   );
 }

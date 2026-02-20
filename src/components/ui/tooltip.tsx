@@ -21,7 +21,6 @@ const TooltipContent = React.forwardRef<
       className,
     )}
     {...props}
-    data-oid="vkk3itl"
   />
 ));
 TooltipContent.displayName = TooltipPrimitive.Content.displayName;

@@ -12,24 +12,22 @@ export function Toaster() {
   const { toasts } = useToast();
 
   return (
-    <ToastProvider data-oid="jw7yv_a">
+    <ToastProvider>
       {toasts.map(function ({ id, title, description, action, ...props }) {
         return (
-          <Toast key={id} {...props} data-oid="a._ncyv">
-            <div className="grid gap-1" data-oid="g1.8i0-">
-              {title && <ToastTitle data-oid="_i927qz">{title}</ToastTitle>}
+          <Toast key={id} {...props}>
+            <div className="grid gap-1">
+              {title && <ToastTitle>{title}</ToastTitle>}
               {description && (
-                <ToastDescription data-oid="q-n5ji_">
-                  {description}
-                </ToastDescription>
+                <ToastDescription>{description}</ToastDescription>
               )}
             </div>
             {action}
-            <ToastClose data-oid="fdoesse" />
+            <ToastClose />
           </Toast>
         );
       })}
-      <ToastViewport data-oid="odyh9bj" />
+      <ToastViewport />
     </ToastProvider>
   );
 }
